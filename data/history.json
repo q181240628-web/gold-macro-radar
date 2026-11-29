@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T00:39:32.507348+00:00",
+  "generated_at": "2026-11-29T08:46:56.093909+00:00",
   "events": [
+    {
+      "id": "rss:cbae3e31cdc1f525fb",
+      "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+      "published_at": "2026-11-29T07:47:49+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:341b5a5d895f52b3ed",
+      "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
+      "published_at": "2026-11-29T05:49:25+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:c71a2dfd8d68e5a8e7",
       "title": "Thanksgiving inflation, the Fed’s debt trap, and Gold’s eastward shift [Video] - FXStreet",
@@ -314,6 +340,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:d0bf1476b228e0f852",
+      "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
+      "published_at": "2026-11-27T11:10:42+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:35364231fbb332bf51",
       "title": "Gold Climbs Above $3,670 as Precious Metals Rally Following Recent Sell-Off - Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLbnZVeUV4bkFvVkRJRHNxY0tQVDNZSXNhYmFSemFCZUJDVmN2OFJnWmtaYWNUQTNaRzhfR2x1ZU1uR2NKV2NzNUFacU1qRDAyc3dndEZva2I5UVpVZG50NXdtNlJiUF9IM09QbkQycDhHMTRTUVI0NG1XN3Y?oc=5",
@@ -418,19 +457,6 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:d0bf1476b228e0f852",
-      "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
-      "published_at": "2026-11-27T03:28:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
       "id": "rss:6ee590c8b726eccb38",
       "title": "Gold Steadies as Fed Rate Path and AI Stocks Frame Volatile Week - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPendmaDVQQ0xtTGw5eHp0UHJkLVpxSlhvNzRrSUpqWjdscV9Xb09VX2JyaEpITmZ1UGx4UmxWNGxBbkxxTHcyMHFnWkZGbkIwUWF3bFpTNnFPbjRnOC1COGFFVkhJWHlSZDNHZlpJMl9hNk44VzBUMjREYy03Vm51WlNKa3BBdkozOWRMV0NkOTZtOEs3bFk2dkFrNEhxQQ?oc=5",
@@ -497,7 +523,7 @@
     },
     {
       "id": "rss:503c1eb139357c230c",
-      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg.com",
+      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWk5iY21FejJMUDVfS2h4ekdoUnQ1RndSalFWS2pkZzJZY1AwSXRnY1otVEdsMUdRVWZJV0NKSUxEM3Boc2VlQXNMMWkweGxJSWVGaFJHcC1qWTk0WTdIbXR0Z3VNQ2N2R054YXZMa1I2eVk4RjU5T09FelF5ZC1KdGJRYnV5bFdvMjJoRzBpMjNoUDkzMDJiTmdvejdOMF85Vy1JZU16eEI1M3VzVlBNa0RyMjk?oc=5",
       "published_at": "2026-11-26T17:02:41+00:00",
       "source": "黄金与宏观新闻线索",
@@ -4632,32 +4658,6 @@
       "title": "Gold: Volatile near term on Fed outlook – ING - FXStreet",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb29zcE1sMG5BTjNvUy1ZY2t5U015Xy1fMm5NU0tiQnZnVWdMbTZVazB1dUNGZnNmMWh1M3padGU3UkplSWhFSnFXMURnODE2ZjRCZVNLc0NZQXlnQlI0M0NuZktRa3NQaWViRVVvQ1ltR1BCeEZzT0MwR1pwNnYtWjFCa0g4SGhkYURyMWF3?oc=5",
       "published_at": "2026-11-17T12:52:28+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:6e0c9cb9eceff6bac5",
-      "title": "James Stanley: Gold faces selling pressure as U.S. dollar strengthens and inflation stays high - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjhzVTRxVC1VLUNLYk9sYnhYRGNITC1nZTM2QnF2Qm9mVWZiSHNtN01LVHZsQmpvekFSTXhrWkZZQm5aOHkydkZVSkpRdlZ4a19wdkllQUlZcU9NemNlUFhCVXhRaF9zQTdZTXJzUkNwWjhaN1otcHJrSVpnenVVbzNtRjZhMk15TmJIZENHRkc?oc=5",
-      "published_at": "2026-11-17T12:10:19+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:b401dabbaa6960b221",
-      "title": "US Dollar, Gold, Silver Outlook: 2026 Extremes and Key Levels to Watch - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDljRjF3dng3YUhZZTB4RDk5Tzdzb2Y4Z3h4bm1JMHRlWERnX3F4X0NDQTFZSnBUSDhnN3lSTjQ3bzd1VHF3MW54U0tRZVR0ZzZPUkVzWFV2ZFJ4U2cyOHVSYkI0QmNGLVUyMk02QXBpSjNaRXFlQ2k0ZEFnWHZaWVhOWk1leVMxT3YySWdQcmcxcWNfM2k1TjBWTFJWMVlHVWdOQkFqbUJUMUt5bHVrdmVSUGNzM2Y3cVZiRXBDZGpzQnRN?oc=5",
-      "published_at": "2026-11-17T11:20:30+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
