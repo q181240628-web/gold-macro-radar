@@ -1,8 +1,21 @@
 {
   "status": "partial",
-  "generated_at": "2026-11-28T18:57:25.795179+00:00",
+  "generated_at": "2026-11-29T00:39:32.507348+00:00",
   "factors": [],
   "news": [
+    {
+      "id": "rss:c71a2dfd8d68e5a8e7",
+      "title": "Thanksgiving inflation, the Fed’s debt trap, and Gold’s eastward shift [Video] - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWm1pSm5RbEl0ZWpnTjFTTzhmX09PTVAxUldiYU1mZTd0Y2xxNVRROWxhY2t3NUlON1pSZy1BLWlCN3E3alRoOGpTUTIyR3NnbGI2Z180LTFtZVk0OVpsZEJXNEZaUGh5SGdBdkRmZmhCcjIzNDFVdUZURVVYSVhWMkF5NWNSSmptX2hjc0FlUDZaUlIyYlhSWVNqNk1jQVlVTUw5dlBIcHlVenBDWloxUDVXWQ?oc=5",
+      "published_at": "2026-11-29T00:29:27+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:8f328675fd0b694b09",
       "title": "BCA Research Identifies US Dollar Reversal as Key Condition for Renewed Gold Investment - Yahoo Finance UK",
@@ -17,10 +30,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:058dbbeadc8e949f4f",
-      "title": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink - Medium",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3h5WkhNM3FNOWJ1NXFDcFZhbThicE1wVDh4TTV0OG9FSE1pc3RnWTZLQVVyS0ZydkNzRFJXUElQemRVNG1hcjJBeGNXY2N0a2ZHSW9takdWZXJfY203bm82eEJQYW02aXBmeXBtS21rNW1rcjgwdEpBVENKcnFuVTZXUTMtdWgtalE1d3BtcTVsYmc5ZENWNXI4MWtNRFFjamhaeThjcUdrMS1PTmJ0bA?oc=5",
-      "published_at": "2026-11-28T11:31:01+00:00",
+      "id": "rss:777137770b769d88aa",
+      "title": "BCA Research Awaits Sustained US Dollar Peak Before Returning to Gold - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDF6OTVQaUk2NUpDZWJlZjlpNEtiRmZNSG1ibFAwanVZcHJqZ1owSzkxOGJPdURHTlVnWFNnSEJES0pOM0MtX2lPaUlyQ1E3X0t2Z2JaUzBWM3pWRUhHeEtFYllXNDJZamFGUWZ4RTNFU0xuaWdLaFdvN1JFcVpnT3h1STRaUlprNUN3dVZrN2c3NmF6V0lNWUduSVc1YmVIM0Z6ag?oc=5",
+      "published_at": "2026-11-28T11:39:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -56,27 +69,14 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:7a023fd7b074c38daa",
-      "title": "Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises - Nation Thailand",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SUEhJSjdxWmQ0TGxnZDYyQXNWVXNBcjVOSVZqUTI1cGExaGtTclpsdUw1aWJiRmVZY0lfUXpqSHd5NjczazVNbmczRmxCMjdmeURfU1d1bUt4U2VzaDFwYzJDSW1aUk9EV2tRb1l5Z2ZYUHZzUlE?oc=5",
-      "published_at": "2026-11-28T00:17:00+00:00",
+      "id": "rss:3ecf7f18acc8847964",
+      "title": "Outlook On Gold For 1H 2027: Will The Shine Return - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0MzTzctR2hQaVhvaGdaWUdqNkJ0VndfV0RxQjVmbzJ6WTVZS1Y2TFQ0VGNudzFNYlRUczFqZkdmV2IwTlhBUkpJbHZBTlN1TXp4TGNrUGZaTmhkQmExQXNrOUoyeVl1aVl4cUluMDROd1lJRU9pMHFybW5lM0k1eEl2ZnBfWDBrRzViTXJPMFU2SnNjc2xrMg?oc=5",
+      "published_at": "2026-11-28T07:39:50+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
       "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:8fa2829bba16c2a315",
-      "title": "The Fed is fighting the wrong inflation battle - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmliMWpYM1hKcjFZem5ydWw2aTBJZ2pOblE3YWFKcWdwejRfR255RnNjUFV3Z29mVkRYLXdHMHZYR2I4bXBseHE0VXBNN19qV3dxb0RBZzY1OG1yUkpfNlNjMHZVazNLSmxPUUJoOE1EMVM5d1YwMjlrUkRSazFsbjUySHRVWEdB?oc=5",
-      "published_at": "2026-11-27T23:31:03+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
@@ -108,10 +108,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:d65e8f241fdd9c2272",
-      "title": "US dollar outlook: Fed hike priced | FOREX Friday - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDk3RmRpbmd4b3RBc1lFaFhCOFI0YVhzdDdNQ0NFWjA0bExPc3QzVVgyZ2ZqSTFlVWhsY0IxZ1ZJZ2F5UTlBZnFBeDRrek1GVjZSY0QtaUt6dUtPS1o3aVREQUYwRFo3dnFjV0Z2QmVoZUlPN05mTkFzajVaQzQ4bmN4X21wZUZ2b3kwbllOUWZ4NWdEelByYg?oc=5",
-      "published_at": "2026-11-27T21:43:45+00:00",
+      "id": "rss:f9abd7505bfe175d71",
+      "title": "Gold bulls eye $3,700 despite surging US Dollar and Treasury yields - www.tmgm.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeXRPOUZ0QzdVM08xMVRfdU5YOGRYdG9xS2ZZTnF6Uk5QaTFlX1dPTXBadmVtaFBlZGMxcHhFNWtkOWVkd3Q5dVNmazQ2aVcwajA5ekJsT0I4aXFkbGlnRFYybzFrbUxDTFJjM25KNndNYWxtUi1ab1E1Q3V2QUFhOW9IWWp6QVlmVXRDUmxuVWtLbW54cnNaSEs1dTZLTm1OUlJvSTFMWnV5Ung3bHQyMFNzWGF0S2sxUjlHaExfRks5N29IVjNxUUtJcnJPcEpjZFV0ODhLTQ?oc=5",
+      "published_at": "2026-11-27T19:41:17+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -151,6 +151,19 @@
       "title": "Gold rallies above $3,600, silver surges as dollar weakness supports metals - Kitco AM Report - Kitco",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm5LT3RrXzNSa0JkTlNiRXNyT2h6c2M4SURSR05SUEo4cm03X2NUU0RTRnlQRTVWODM3MU1zV29qRENuYjhIMDZyc1VaR3Myb1ZxXzBHNUw3dHZfWWM4dkxWaXlld21FVVZsd0lLNkNpNkFORnhTM3R3SmxMclRBdWN2OW9NT09qU1VLeDBJVUl4Rm1lWEpveTBlaTNmT1hBUVljWFBIbndXdGJ3YlptOW0zaDVDN01vZzlqRlpB?oc=5",
       "published_at": "2026-11-27T13:43:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:95b6851510949f636e",
+      "title": "Gold Surges 3% as Precious Metals Extend Recovery From Recent Lows Despite Fed Rate Hike Expectations - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFRfR09sY3YxUkhxcW5paUFfaWNWQ1Jjd1ZjV0dVOE56ZE1XQ3NVaWxtTkkzd0w2b01pZDA4ekhmWG0xdVNLdGx6M3RscWVHTFVva2ZFajBZdG1UYndsc0hwYmp5SFpSbGFwNU5PelRzT282eFFYbG9JYUUydEZGZWZHVnN1NFdKWGtVRTVCb2hxVHl3WkEtbzI1VVNwNHc0?oc=5",
+      "published_at": "2026-11-27T10:15:43+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -264,6 +277,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:13556b954b4cdefb5f",
+      "title": "Gold drifts lower as Fed rate-hike fears loom - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczNWcXJNQVFwUEZ5UjlTc1o0ZFE5NVFYZzA2eTJURHRsMmRMRmc1LTZ1TWszbFYyN05QRHRiQ1VIb1ZxUE9pTUs5WDVya1M0WFJEQ3lCN3J0T3h4bndfa1NyZFB4VFFaby1NWVdRRlFZeGlKdDNnYkRZN0c0eFZQY3VSWS11NW9SbUdndElMZk9oNk1kd0haVWh0Rl9VcTA1MDg1REE1cHZXWk14Umc?oc=5",
+      "published_at": "2026-11-26T11:08:29+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "bull",
+      "reason": "标题提到降息，通常利多黄金；是否超预期和资产反应需核对正文。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:eb2c38784d32dd61a0",
       "title": "Gold Prices Mixed as Stronger US Dollar Pressures Spot Bullion While Futures Advance - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnlfVEJMcWJYVzVPSUx1MFk3TDI0Nk5wS3lqODd1ZmoxY1kxMGpxUDM1SWY5bnRMMGx3N2pvSHVTQ1llb0U0ay1VZXZVYnY2UGlHVGJsaVFsazdxcFVOSnBfM0JvcENIQkM2VXkxOHpScWdTNl9TYWdrUm5vTllLRTNWanJ2X2Y3X05hQVdPUDNXRWVGOEZSeXBYbVBfdlY0?oc=5",
@@ -301,32 +327,6 @@
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:df0e5d335902a83fe5",
-      "title": "Gold dips below US$3,500/oz on 25 Nov as US inflation rises - Nation Thailand",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HOVRmOURTZmVnN2prUWlJR0tVS3RHRHVYbHhDdHZUNkFuMlpUWGxTQVdxQzVHYVRwU0R2Yl9iRmY3aWItT2F2WjdlYW0xNzRVX0xXOFkyWUluNUZ0eHUtQndwcHVpOWZueEJLdjEydDlmT1Y2NEE?oc=5",
-      "published_at": "2026-11-26T00:28:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:f476a6776e93019b34",
-      "title": "Gold Holds Decline as US Tariff Plans Reinforce Rate-Hike Bets - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkQxbTNiWEs3QmZBV1ZoVV9Nb1kyM1dUSmRYT2RWYkQ0eTV6cktjakV3OXRjalVYSkJ2Q2FBdFhUbHl6V3VBTHFzbGJFU1RacTRrUGxFWHU2Y0R3OXZKXzlaQUVPc3Z3TjJ1MkRnVGNwMlpHYzhwbVkwRTFLbVc0ZTkxa3ExQU1iYTcxU3Q4czZTVVhDRE9iYTFCak1aZ3BnQ1ZGbldMSGdaQ2szYXNQX1FJTQ?oc=5",
-      "published_at": "2026-11-25T21:25:11+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
     }
   ],
   "summary": {
@@ -343,18 +343,18 @@
     "expected_feeds": 5
   },
   "errors": [
-    "DGS10: TimeoutError: The read operation timed out",
-    "DGS2: TimeoutError: The read operation timed out",
-    "DFII10: TimeoutError: The read operation timed out",
     "DTWEXBGS: TimeoutError: The read operation timed out",
-    "DCOILWTICO: TimeoutError: The read operation timed out",
-    "VIXCLS: TimeoutError: The read operation timed out",
+    "DFII10: TimeoutError: The read operation timed out",
+    "DGS2: TimeoutError: The read operation timed out",
+    "DGS10: TimeoutError: The read operation timed out",
     "DFEDTARU: TimeoutError: The read operation timed out",
+    "VIXCLS: TimeoutError: The read operation timed out",
     "T10YIE: TimeoutError: The read operation timed out",
-    "PAYEMS: TimeoutError: The read operation timed out",
-    "ICSA: TimeoutError: The read operation timed out",
+    "DCOILWTICO: TimeoutError: The read operation timed out",
     "CPIAUCSL: TimeoutError: The read operation timed out",
     "UNRATE: TimeoutError: The read operation timed out",
+    "ICSA: TimeoutError: The read operation timed out",
+    "PAYEMS: TimeoutError: The read operation timed out",
     "PCEPILFE: TimeoutError: The read operation timed out",
     "RSS 美国非农就业发布: HTTPError: HTTP Error 403: Forbidden",
     "RSS 美国CPI发布: HTTPError: HTTP Error 403: Forbidden"
