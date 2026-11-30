@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T17:51:06.289178+00:00",
+  "generated_at": "2026-11-30T00:15:07.894549+00:00",
   "events": [
+    {
+      "id": "rss:2d5cdc1823de982a7e",
+      "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+      "published_at": "2026-11-29T23:14:37+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:f1ad2d4d5a6cd18687",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
+      "published_at": "2026-11-29T17:35:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:110383aaf377dbfc27",
       "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
@@ -19,6 +45,19 @@
       "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
       "published_at": "2026-11-29T07:47:49+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:13df97433b3d48b825",
+      "title": "Fear of the Fed Hurt Gold and Lifted the Dollar - Robin J Brooks | Substack",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82bW5jakhVNFZTTzdqV2xNZE9aTm1OLVhwOUVKOG1xYW1USGJEQUxPOVlZNVQxUFhqWG9FWkFHODZJY0NPQko5TE03WXVESHNjTUdWN0F1XzBQT3d1a1Y5UGV5QkVFOF9zaENaS1dpUDdfc1ZRVGZ1WXNFSGE?oc=5",
+      "published_at": "2026-11-29T07:00:45+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -445,7 +484,7 @@
     },
     {
       "id": "rss:85267a4c65cb6e0b28",
-      "title": "The Commodities Feed: Copper and gold rebound while oil extends gains - ING Think",
+      "title": "The Commodities Feed: Copper and gold rebound while oil extends gains - ing think",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1FFamxHWGxzaW1Gc05wWnhRdTVuRWt5NlRWbldTZXdaalQwOGJVRzdvbGhVSy1waW5ONW5pWG84UlhKVXljVUJscjdGZGR5RV9GSVBQMGJXWTZYTERRS3BsNTZ4elkxa3l3OUZ6LVVQTG13bno5NDgyY0JRcTZjamxZcTltN25nOF9yS29GclRlOWNuY1hSamR3TDduZ1hkTVE?oc=5",
       "published_at": "2026-11-27T08:02:36+00:00",
       "source": "黄金与宏观新闻线索",
@@ -4623,45 +4662,6 @@
       "group": "news",
       "signal": "unknown",
       "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:6903caa9a46615b9fd",
-      "title": "Why gold and silver prices have fallen to their lowest in over a year - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDJuREJBSTFrM1VBWWU2dkhfblZ2dHkxWEJsa1ZvVjVtVG9aTTJJZG1oeS1WM3QxblV0Z2JoWXE4Y0RkemFWZUpXcGczeUx4X09EeUIwVXBPNk1rSlNCRHZNM05PWEh4RkhldFdNNS14M1RwNnJTWDJvYjU4WkR2bTZfbU4?oc=5",
-      "published_at": "2026-11-17T15:21:55+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:931ede68820002aaa1",
-      "title": "Gold struggles near $3,850 as traders bet on back-to-back Fed rate hikes - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtWTjJMVFRtUzNQWVJIMlhHTV9DcHJHbXFfb3V2dl9talY1NFZTWGF1YlhqdUlUZkpyaWd0aGhJWk1tR1hUd1hjQjlLa2FJUEZBajdTNVZEbHdwN2ZjZUg1WTR0YmtmYm5VcTh6ZWZSMHJFMEpJVlFEM3o4WHFERzZOampRZUZtNlRCRWZ6RnF1NnVtNlUySTNhVWUxQXNjMkRjd1VQakRtRGkyd2g5ZG9VYUo?oc=5",
-      "published_at": "2026-11-17T14:47:39+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:6d24b58bba7aba9554",
-      "title": "Gold Holds Near One-Year Low as Dollar Hits 19-Month High - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oa2ZUd1BUU2Rhb0V6Nzltc2lmV01aMzJWS20tTHI3OTRiMFU2RmlQSzlwWmJncUJzclB2NTBCLVhvcVFUbnFwRkttWEM1MGoxSHZ4ZDliRWFHTWQyYWpjcWduZU9XOGtoaGJIQWo5VWJqRGJxZlE?oc=5",
-      "published_at": "2026-11-17T14:35:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
