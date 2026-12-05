@@ -1,8 +1,21 @@
 {
   "status": "partial",
-  "generated_at": "2026-12-05T09:03:47.202697+00:00",
+  "generated_at": "2026-12-05T17:59:03.310441+00:00",
   "factors": [],
   "news": [
+    {
+      "id": "rss:d59c595de7654d9c3b",
+      "title": "Gold Swings On Weak US Jobs Data, Rebounding For Second Week - Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXp1UHlWOVhvV25hVDI4SWRMLVN1RE9yRjcwMWwtRUhEM0J0MU5CSm9BVEJPTk9FVmtfZ0lLVVNkVWNPV3M5aHNUMWZIZjNrUHFLTFc3b2gwc3VZMV8wWXMyNDRoakRBaTB5a1FwdkdDOEV1VXNBYXE1MDBIWjF4RVB0bmZjYTI1YURjMk1xd2E0R0RTUzVpeV9fb242UHpUMDljMndPTktvd1l1OUlkc3E4WjRlWG1q?oc=5",
+      "published_at": "2026-12-05T10:00:44+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:d6bb435bf8b75fad83",
       "title": "Gold rises 1.4% on Dec 4 as US payrolls fall by 6,000 - Nation Thailand",
@@ -108,45 +121,6 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:04450e9ecc4aa0a439",
-      "title": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged - www.tmgm.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakV5VjdZOXFfeWlLMElJUjdpeEZKakI5XzRhWFNoUmVPRTVqVEJTREIyLTNzUUdRaGFMSlRCOUJZdnlpbEZ5OE1ZeG9HYWFpaE53T3V5ZHotVGctZGF0dEtuMkRpamFITUFzSUU3SG5BSjFGMXhTTHJfbERHdnpMNWZuZ004SDZESFB1Tzg5YXd0WUlubVJURS1TNWVjaUcxM25HMWg4M2ZnTENILURiY05NMEI1WVpkLUFPRHdSMHZpdmZscUE?oc=5",
-      "published_at": "2026-12-04T18:13:52+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:c08ab32f5a025ef4f6",
-      "title": "Gold’s 1980 Peak vs. Today: Will History Repeat? - GoldSilver",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53VVlacWRMa3ZEN2VOTFIybDBybDZVYTlydlpnbXdfUFBkZTVPV0RRZFhiRllEYkpYZ2xOd29YRUhoMUVqUjc0ekpLS25uaVFCV3ZHckw1SXVRMUVubjkzbjlIY3FEeERyVTFHdmExS0JxSUg3SVE?oc=5",
-      "published_at": "2026-12-04T16:35:16+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:03810c9ad32a58b39e",
-      "title": "Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2YwREs5RTljNTRRUWpWQWhPMzVBYlYtQVlKLVFFVEZpMXNmbVNxUkFkcXZtdGlxYUVRTzZIY1hsdXdqMGoycWxGZ1lDQ1BpTmNEMF9uakhOUnc4RmpOVUpfZWtnWW1UUmhQNlAyMTlZV09vZGl4Y182ZkJnZHo4Zml1RlBXcHM3RF9BeU9nWHdlazQ0aXI5azhxY3lEZW90cVlZR3JMQmMtZ1N0dlltS0NTN3lvaWJmY2Fla3ZYXzhLQUZRUmdUcQ?oc=5",
-      "published_at": "2026-12-04T14:33:31+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
       "id": "rss:0d49af07029c83f644",
       "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHdXUS0xOTgtRUh4d0xjejh4OEJzYmttcFBrOGZhREE5UW1XUGotUWJuaTZyaVNTU0p5cTRYSHRxZFhlcV9Ed3Z2N2c1NElzTVU4cnhQbnZMbWRpdV9LVEFsS0MwRXd3TldWbGsyYnpPcmplcGZGN3pDN0tRRzF0T2x0NF9TR1Y5d2RwcVFDbGFuV0RDd0E2cHpfUVR0S294aDlJUk9lUjF1eHROZVAzd1BxdG8?oc=5",
@@ -181,19 +155,6 @@
       "group": "news",
       "signal": "unknown",
       "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:374210ab61f762b198",
-      "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
-      "published_at": "2026-12-04T13:35:58+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
@@ -238,10 +199,23 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:670b5d079dd5d85267",
-      "title": "Gold Slumps As Dollar Rallies Ahead Of US Jobs Report - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVZ6bG9ReU0ycG8yMThwbTc0S3lIcDFnSFllNzhCbkRiaHgwVDlXY2gtYUxIa1hMYnZBeUFTR1BGbXZVYzlod3dIQmRseXE1Sk9qa29JZFkzSm9BWjdQUDBuZW9VbWFSQzhMTzRkSzk2WEwzUE1RaWJsY2ROUWJSeEszZXlwZw?oc=5",
-      "published_at": "2026-12-04T09:38:00+00:00",
+      "id": "rss:10867f534b338e1e0a",
+      "title": "Shafaq News..Gold prices fall ahead of US jobs report - شفق نيوز",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqZ3NxZG5ady1BTS0zT1lycEkzdmV0dVlvRTNJNk44OFFhMXdwRklPUFNpcERzU0g1Q2hodzNGRUNDN00wSEthbllPVlE5X3piSkpITnU2QU9KMjV3eHI5aTRzQnBJdklTdFBsRzB3WkpTVTF0WWZOV05vd3FMck0?oc=5",
+      "published_at": "2026-12-04T06:33:22+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:a176a4e722f546149d",
+      "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653? - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWtZM0JEMUNtdGVqTmJETkNkdGZBVm8yVG9oazZlYV9ockpKemx1QXYyNlloTm5zZmczd1IwTXpOVHJvaTV4Tm5pQlVzS0YzeGxKMDhCOWpNeEtGQVRYMDI0QjluS0FOSGRIcWtwVTRmTlRrZVdJVFE2Y3ducWVlMTNTbUcxbXNYQmpHWXR6V25LaWliRmJxcV9OU093RERDcTltYVdYRDdjYjhJNFhscjZqMGh1dzQzejc5OUVXa1pqUzk4ckFqaU93?oc=5",
+      "published_at": "2026-12-04T06:04:02+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -290,6 +264,45 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:6ea854f811e8083c4d",
+      "title": "Gold rises for a second day even as the US Dollar hits a 21-month high - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmhyVWFXNWtmbW9xWlJYejdieGdjLUNFSzhISXJiRjZiRWRZZG9IXzJzVkR3dzBLeDVNdzI4ME9oeDNwTjV5eVBXelJNclQxLU1VSmh0STF4by03RFkzcHBkUnE5SWZRLXhFbndXalhNM3hHdFB3NWRDT0xla3VNWXd1akV4TzFqUW8tS2lhUmItV1h0TkVBUF9nak41elZOV24yd1Q0XzRGTTRKZm1GMTJhZXltWUFl?oc=5",
+      "published_at": "2026-12-03T16:25:43+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:5cb053c9183fa2ef71",
+      "title": "Gold prices surged 3% in a single day, breaking through the $3,760 mark! The convergence of the Federal Reserve's blackout period and a retreat in the U.S. dollar has created a repair window for gold ahead of the non-farm payrolls report. - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLU91eXUwc2pQLXdfWU1XY0hxY2d0WWNsekNSMGstT2Y5SDBxaEgyWkFPS1JUSnRyd0NNQW1mbDZhZ0R2SkFDZVJXTDRCUTdoYS1RRk92WHhHMWNiTVRRVG5xU1k5OThhN29BRnVsSlRBM3MtSHA4ODE5Wk1GdHZPR2FvNWVfQnJIT1hScVM1ZW9tRFREOXhIYlVxVTdOUQ?oc=5",
+      "published_at": "2026-12-03T13:07:10+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:a83008857c8252df91",
+      "title": "Gold rebound stalls: Strong U.S. dollar and rising real yields continue to exert pressure - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXFBWjBHcDdjWDBJS0JIZDVGXzhrVGc2Tzl6Si0xU2NzeUgzb3ZQbWQwVnNNRFNBbkt0VHNXRDluS1kzZGNNcFFGS19oeUdZNUlIREs0d1FIdzd2Q3pDZXBSZ3RvM2tMcWI1Z1Y2dG5jNkJzUmE5YnNjZUVtc01YUjQ4R3haQVUteUM3OU1VdE9PdmR4QWk2NTRobHY1N1FWcXh3cnZR?oc=5",
+      "published_at": "2026-12-03T09:34:06+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:b4297ab24380f22b64",
       "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - StoneX",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5",
@@ -314,19 +327,6 @@
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:1aa8f11a06c2d81e41",
-      "title": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0lnbTlUODJyLXV6c1FQcHdpTjRjeHRWSUFVbXZsOUEtMFhzSmpSUDRvYzU5SllLR3NrR0RCN1lCdUpuZi1NV0l0RW0zS1gtcmhMMVY2T1pPdHNCTkFWQlM3V0pqMUdxc0tra3pURjZuZFM4N25kRERyYmdEdVczM1QtTURnd180dGlNZ2tDX2VmcEpnNnRnTHRrQzQyYnFKU0UzYUpEdEtBVjdhcHRfSm5SQ0dBTjNj?oc=5",
-      "published_at": "2026-12-02T17:59:28+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
     }
   ],
   "summary": {
@@ -343,18 +343,18 @@
     "expected_feeds": 5
   },
   "errors": [
-    "DFII10: TimeoutError: The read operation timed out",
-    "DGS10: TimeoutError: The read operation timed out",
     "DGS2: TimeoutError: The read operation timed out",
     "DTWEXBGS: TimeoutError: The read operation timed out",
-    "DFEDTARU: TimeoutError: The read operation timed out",
-    "T10YIE: TimeoutError: The read operation timed out",
-    "DCOILWTICO: TimeoutError: The read operation timed out",
+    "DGS10: TimeoutError: The read operation timed out",
+    "DFII10: TimeoutError: The read operation timed out",
     "VIXCLS: TimeoutError: The read operation timed out",
-    "PAYEMS: TimeoutError: The read operation timed out",
+    "DFEDTARU: TimeoutError: The read operation timed out",
+    "DCOILWTICO: TimeoutError: The read operation timed out",
+    "T10YIE: TimeoutError: The read operation timed out",
     "UNRATE: TimeoutError: The read operation timed out",
-    "ICSA: TimeoutError: The read operation timed out",
     "CPIAUCSL: TimeoutError: The read operation timed out",
+    "ICSA: TimeoutError: The read operation timed out",
+    "PAYEMS: TimeoutError: The read operation timed out",
     "PCEPILFE: TimeoutError: The read operation timed out",
     "RSS 美国非农就业发布: HTTPError: HTTP Error 403: Forbidden",
     "RSS 美国CPI发布: HTTPError: HTTP Error 403: Forbidden"

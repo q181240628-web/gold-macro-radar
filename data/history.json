@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-05T09:03:47.202697+00:00",
+  "generated_at": "2026-12-05T17:59:03.310441+00:00",
   "events": [
+    {
+      "id": "rss:d59c595de7654d9c3b",
+      "title": "Gold Swings On Weak US Jobs Data, Rebounding For Second Week - Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXp1UHlWOVhvV25hVDI4SWRMLVN1RE9yRjcwMWwtRUhEM0J0MU5CSm9BVEJPTk9FVmtfZ0lLVVNkVWNPV3M5aHNUMWZIZjNrUHFLTFc3b2gwc3VZMV8wWXMyNDRoakRBaTB5a1FwdkdDOEV1VXNBYXE1MDBIWjF4RVB0bmZjYTI1YURjMk1xd2E0R0RTUzVpeV9fb242UHpUMDljMndPTktvd1l1OUlkc3E4WjRlWG1q?oc=5",
+      "published_at": "2026-12-05T10:00:44+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:d6bb435bf8b75fad83",
       "title": "Gold rises 1.4% on Dec 4 as US payrolls fall by 6,000 - Nation Thailand",
@@ -604,6 +617,19 @@
       "title": "US Dollar weakness lifts Gold to two-week high as markets await US employment data - www.tmgm.com",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2cwdk1mbFRlOTM0V2FSNTlIb1VDZDRDRnk5aGlmMjM3Z0RGd2NwN00teTVvVjhYdTV3b0RwTGVzaVlWQmFTMW1hZ3lKbXVZT1A4Yll6SmtnOWxsRVBXb3JEZUlrNHFsOGIzS3lZWkFkbDY4U0xnbFc1RHQzeGJnX2NaWWxEQXhqR0lfaFdIcDB4TUJNZm9UaWFyNi1hcnhmYVZmOVhMaF9Dc3VRQ0o1V1ZTaXhQLWcxSkJFMXdyS2dIS3J6eldlRU5RTnFxN2w0S2tmd1ln?oc=5",
       "published_at": "2026-12-03T11:25:33+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:a83008857c8252df91",
+      "title": "Gold rebound stalls: Strong U.S. dollar and rising real yields continue to exert pressure - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXFBWjBHcDdjWDBJS0JIZDVGXzhrVGc2Tzl6Si0xU2NzeUgzb3ZQbWQwVnNNRFNBbkt0VHNXRDluS1kzZGNNcFFGS19oeUdZNUlIREs0d1FIdzd2Q3pDZXBSZ3RvM2tMcWI1Z1Y2dG5jNkJzUmE5YnNjZUVtc01YUjQ4R3haQVUteUM3OU1VdE9PdmR4QWk2NTRobHY1N1FWcXh3cnZR?oc=5",
+      "published_at": "2026-12-03T09:34:06+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -4577,32 +4603,6 @@
       "title": "Gold and Silver Slide as Fed Eyes Rate Hikes at Dec. 9 Meeting - JCK",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mNWFoeVE3YlRUWGU3dTFzNzVoYWFJMmRaM0UtVGtoYmtlZGtvUFZ4RXJDU1JDRGNncERzQ25Cc215SXpQVXZsU2x2OE1NQXFIazk0dUZSR3FVUDZmZ1lYSTVwLVhSd3JTYXNaOUJVNmRHekpt?oc=5",
       "published_at": "2026-11-20T18:34:46+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:0e9b8376eda19fa82a",
-      "title": "Buy the dip: Société Générale sees gold hitting $5,000 in 2027 despite sharp selloff - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmZEOFB4dnVmcGlMTnVxS3pNVTFjbFF3d25NelhTMy1yZmtWMmlOZndzbVBzS1dRV1pYNDVoazFTb25fX3dXQTdkZUJ2bjUxV3FETnJvUHhWQlRLVUE5SkVvQVpYRS1kWU1IeDhlWW05ekVDSF8wd1p5V2c5bFQxZi1uOWdmSTZPeTRXc3hBSTBJU3poWXUxaG9yUHhVbnBaVURycWsyQTlrV0F5NER1UUd4aHhvLXhRLXVpNQ?oc=5",
-      "published_at": "2026-11-20T18:11:27+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:5089fe581c00b6c4e1",
-      "title": "Gold declines as strong US dollar and rate hike expectations challenge appeal - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2N4eTduQkhtLVdsdk9NX3FQVlQ2WHBpdngxM3owMU9FU2I0YlA5YUFtOEVNVEpMRHpVMXpiX0ZMYmRRUnZtNWxOdDVVMjNaQTZfTnN2enE4NzZ1dTEwZ1hEcnFUeGhOR1NLb1ZtM1Z6U2E0ak9NenRnY0pRekcweFFIRzl0eTJKMDRtcUtR?oc=5",
-      "published_at": "2026-11-20T18:08:32+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
