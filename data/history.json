@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-06T07:32:15.786554+00:00",
+  "generated_at": "2026-12-06T17:09:06.792927+00:00",
   "events": [
+    {
+      "id": "rss:2f70767b324c516533",
+      "title": "Bullion watch: Gold, silver prices face fresh volatility ahead of US Fed policy decision - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUWJkeUhtb0NtZlc1bXFndWYyWU9tR2JsYzI3eUZFWkdzV1Rva0NHa3UxZmh6ZWtmNW1iQ0JpQ3hJaWgxQ1JqTzdPWUFqNTJiQjNFY09xekdfb0hyNmRlMXpUTG53dWhnMmNOUXN2b0hfaS1WX3JaTnAya3ZORTR5bGp4eVFQVnVKcWFtTVV4d3pSQzFqX0dSd1YtMjJ0WFpFTGlJVFdZYXdiV29ZVkRRNzlsZU5INVhkdl9lTVlTTEJXYUMtaFBxQnZlNzlFMU44bzVhS1pYcy1jeVRmcXdvU1JlY0E2dWdSenY2VjRvNWRNV2Q5V29XZXdIUnlMaF9wQ1HSAYcCQVVfeXFMTkFqZ0RSanRPalA2UmdfWHc5ZnJ5YnhfNXZaYm1xZDlGbTZHckU2UmEweVU4bGxkaERoa0M1MWE0UUlMeGFqREp4SW1nQVJkeEI1Yy1MTXdONHV4VEdERHVfajlVMjlLVms3Y05wWEpXLTNIZ2Z5em1NV1R3bWg2NUhiUEVadG9ZZHhscFp4NFZQUWpjVl80bWhHYXg1OERBaHN0azdtVmlHUzMydlNhTXg4SVUxOFZZS1l1N1lwdTJQN0p2bWVxR2ttQy00WEFIN0R4QjdFeXNIalY0Y2gxLURNNkFZbC1vbllVSUJoQWtsLTVpMkZJWXhvSkF1eEhtXzY2bFRpWFk?oc=5",
+      "published_at": "2026-12-06T15:09:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:9747586475a8394483",
       "title": "World Gold Council sees scope for a rebound after 6.3% October fall - Nation Thailand",
@@ -132,10 +145,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:d122b73f7e51bc0e3c",
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "published_at": "2026-12-04T19:24:13+00:00",
+      "id": "rss:4fbde088452086a9c1",
+      "title": "Gold Price Today on December 04, 2026 - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzNNaERVMkdCX2F6bHp4UWpHZmNfOTdGX3hQZnJDR2c2d0hzNjl0RGhJSnpYZnpMdEgzbjNzREJRTFNjY3NsSWdOZ3lOaWF5dVo1eDN4WnhpX25aTl9mQzlDbl9oUU9JVFR3Um1wc0J6eWJiNkdGM0lPYUJWZzd1WGhBdWVoOTQtVnV4Z0xZRUtPQlpyUDdpeldyN1BvRW5FdzZZ?oc=5",
+      "published_at": "2026-12-04T21:03:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -162,6 +175,19 @@
       "title": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged - www.tmgm.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakV5VjdZOXFfeWlLMElJUjdpeEZKakI5XzRhWFNoUmVPRTVqVEJTREIyLTNzUUdRaGFMSlRCOUJZdnlpbEZ5OE1ZeG9HYWFpaE53T3V5ZHotVGctZGF0dEtuMkRpamFITUFzSUU3SG5BSjFGMXhTTHJfbERHdnpMNWZuZ004SDZESFB1Tzg5YXd0WUlubVJURS1TNWVjaUcxM25HMWg4M2ZnTENILURiY05NMEI1WVpkLUFPRHdSMHZpdmZscUE?oc=5",
       "published_at": "2026-12-04T18:13:52+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:d122b73f7e51bc0e3c",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "published_at": "2026-12-04T17:41:41+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -4577,32 +4603,6 @@
       "title": "Gold falls toward $3,500, silver slides as stock markets enter correction territory - Kitco PM Report - Kitco",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWVLN2w5UTZadnN4a2JLYzRka3dZUlB2U3pzdm1SQTJQOHZmZU9KaVhyMjNKQTdnTm1yOUFIT2RHU0dpN19mYkJGYmVqZVhWNXctLTZ5MEhyempMTWFwZm1Yang3TlZMR1dPa2pPNGwwa0dqQlY0S2VpM0RqSEV4Y243VVZxTXJrZFByN1pva0M1T2FjSzlNOFpNdkdLQi1kOWVzSmwzM2xrV0p3VlV1NXBodw?oc=5",
       "published_at": "2026-11-20T22:53:30+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:680fec80fa1aaedb80",
-      "title": "Wall Street stays bearish after gold’s slide to $3,500, Main Street pessimism deepens ahead of holiday week - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzNZSEhWdkUzUk5sejZ4cDNvV3YyZ1I5d1RSUFdrLXNILVZIS1RmZU1ROTE3RG5fZllqc2lZNzh0UkpyYmk1Uk5GUjlxOGVxdW81WTdsRFZzMlpQdkJNUjhLM1EwZlg0Y2ZXb0VJLTB6U0FtMjlxVUF2UkFGNEVYNWZ1THNBM1cxTkxCd2hUY3Y3ckRrUE9zZFpkbHphdkN0aDhWOE5LT1RwMTFYRVVLeE05Ti1remM?oc=5",
-      "published_at": "2026-11-20T22:26:49+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:054965fe3bdd4ddc80",
-      "title": "Gold Set for Worst Week Since March on Hawkish Fed, AI Selloff - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkRDQWZYNXlObXhXM0Q1TEFtSXhxV24ySVdMUnNCVWRRSnJDTkVBLWtJR1lTWEliYzRIbWhWeEFRYzUySHFObzRJajNFWW5wd2lmZ0tIeXpQaFZfdlRZaFJEUTdRVkFKUW1HNDZ1dWhXU1QzSFpIOF80MUJkSWJsdTY1ME9CRUVVYVY0SllFVFYzR0pVVER4YjVSNGp6Y2tIR0ZSRW5yS1VHSHV2OU9MU2lB?oc=5",
-      "published_at": "2026-11-20T22:12:39+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
