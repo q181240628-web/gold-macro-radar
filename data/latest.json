@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-16T21:44:19.651945+00:00",
+  "generated_at": "2026-12-17T02:24:43.204403+00:00",
   "factors": [
     {
       "id": "DFII10",
@@ -22,7 +22,7 @@
       "url": "https://fred.stlouisfed.org/series/DFII10",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
       "id": "DGS2",
@@ -44,7 +44,7 @@
       "url": "https://fred.stlouisfed.org/series/DGS2",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
       "id": "DGS10",
@@ -66,7 +66,7 @@
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
       "id": "DTWEXBGS",
@@ -88,7 +88,7 @@
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 5
+      "freshness_days": 6
     },
     {
       "id": "DCOILWTICO",
@@ -110,7 +110,7 @@
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
       "id": "VIXCLS",
@@ -132,18 +132,18 @@
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
       "id": "T10YIE",
       "name": "10年期通胀盈亏平衡率",
       "category": "breakeven",
-      "date": "2026-12-15",
-      "comparison_date": "2026-12-08",
-      "value": 2.07,
-      "previous": 2.13,
+      "date": "2026-12-16",
+      "comparison_date": "2026-12-09",
+      "value": 2.09,
+      "previous": 2.11,
       "unit": "%",
-      "delta": -0.06,
+      "delta": -0.02,
       "delta_unit": "百分点",
       "comparison": "较前5期",
       "signal": "neutral",
@@ -176,7 +176,7 @@
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 0
+      "freshness_days": 1
     },
     {
       "id": "ICSA",
@@ -198,7 +198,7 @@
       "url": "https://fred.stlouisfed.org/series/ICSA",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 11
+      "freshness_days": 12
     },
     {
       "id": "UNRATE",
@@ -220,7 +220,7 @@
       "url": "https://fred.stlouisfed.org/series/UNRATE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 45
+      "freshness_days": 46
     },
     {
       "id": "PAYEMS",
@@ -242,7 +242,7 @@
       "url": "https://fred.stlouisfed.org/series/PAYEMS",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 45
+      "freshness_days": 46
     },
     {
       "id": "CPIAUCSL",
@@ -264,7 +264,7 @@
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 45
+      "freshness_days": 46
     },
     {
       "id": "PCEPILFE",
@@ -286,10 +286,88 @@
       "url": "https://fred.stlouisfed.org/series/PCEPILFE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 76
+      "freshness_days": 77
     }
   ],
   "news": [
+    {
+      "id": "rss:db097412fe3382ae75",
+      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2RRdG9HMVZtd0FTRThybWVhNzFWaEl1QzgzYXFjbzZiUWV5MGtEaVBwRFlpQzl6WUxQQ2hJYmtLemZHeU9LYlVNSWNpbGt5X2JRc0RZd29RVVVXdDVuWGNxNlJjSXJISDRSZXRhd2FJeWl1TDd3bUlYYUs4endla0lqYmRuN1pxalNqN0MybEFyWFp0RW52Zi1wQVpiVzNod3VoN3QwVDduNWlLaHZqVEU3aGtPTFExVDVBekwyRHJhdw?oc=5",
+      "published_at": "2026-12-17T02:01:25+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:e5c45042048e4cada1",
+      "title": "Spot gold falls 1.8% on Dec 16 as dollar hits 21-month high - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56VHlTV19tX1I2TFJHVDdsMmY4Z2NxczlCdmJfYUNtalVYSWllODF1LUxDbnR3aF9jVlFRM3R5LU5ITFJxejNpZzNLRUYtUjAydy1IRmk1VXdyMi1EX0hWM1BoSGtfRTlGQ1RrVktibmM1cGEwbnc?oc=5",
+      "published_at": "2026-12-17T00:51:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:f2840f6528b8242174",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+      "published_at": "2026-12-17T00:27:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:0fe58c4a426fa29027",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORmwzOWpCMVZha0ZORWJrN0ZTMTJWYjRJcEdtREVMdzFqMUplNEdKR09ROXRVUmFZRlQ2RWlXdzhncThtMktMRjZLaklQY3ZnZzFlSW9lcTlHZUUxNFRjLTdzdEs2QXpFcWM0ZkpPNXBPbF9fVFpRMG9GSmhtZndRQmxhLWdNOThUTkNfUFZ4U29adVFjei11N0w4MExiRXdTWDc0VTU2RjhhTUFpeE10ZmllTURaSGlKUXZmSzYxSFRvSm1zTVQ1TklB?oc=5",
+      "published_at": "2026-12-16T23:54:50+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:261d33f643754a3b1c",
+      "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
+      "published_at": "2026-12-16T22:14:12+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:bb5c58cabba8af6bf6",
+      "title": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2J4M0VlOGNVRS1FODRadjlVdHFqNzFlYmk2aUlzQ3hyMDlrckF0end5WlJybzZ5Z3dWZzRQS25GbW5WVHFzdzdFSFEzVHZhMkFYQm5jN2tzVEQwUm5TMklhcDRJenM4SUU5Q042bmFDWGw3YWxRbnJkTHpWMHdxMUNQVkFfSFNscVBJd3IwMFpxQ09NY2U0Q3Z3eTgxTzV0d2xyWF95eGpESUNQQ1E?oc=5",
+      "published_at": "2026-12-16T20:00:32+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:064acaeddaef4c0c80",
       "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
@@ -343,27 +421,14 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:fe5324a4c761919083",
-      "title": "Gold Slips on Fed Rate-Hike Bets - ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nYWIzdFRZR1RqRDdJZDN1RG5tR3ptaVB5WUhyRGh4cC1kN0NvV0VBSnBBdXlFNWJDMURlbEZ4YVNUZnlTTzlseVRqSmIyUk96eWU2dDcxSUp1MVk2dFdXa3hoYzlFaEFiM1BRMjBrRFhYLTZHVHFBc0NjNWRGUQ?oc=5",
-      "published_at": "2026-12-16T18:21:54+00:00",
+      "id": "rss:34c766c28842a6f214",
+      "title": "Gold and Silver Fall as Dollar Strength and Fed Hike Bets Weigh - GoldSilver",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEVCOXpRNDdRdlRlZXU1SVpPazNVTnJhUGEyYXZ3d3pVLWhOV1hNNXMzc2o1RmV3emRwc0hyeFkyYWhxME9ac055YUxvamVUU2c4cFllUHYzcy1iSEZkdHhyZldta1FNQTIwMmI1ZVdNYzJFUjJrRjQxSE9McWVHUXF3VmRhd0F2NXFMUTB6WTlsNC1YSEE?oc=5",
+      "published_at": "2026-12-16T17:42:33+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
       "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:e7bece4e99e7c58c5c",
-      "title": "TSX opens lower as gold price drop offsets oil gains - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
-      "published_at": "2026-12-16T18:20:34+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "mixed",
-      "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
@@ -447,6 +512,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:6883b886e0c1f46635",
+      "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
+      "published_at": "2026-12-16T13:33:37+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:a0ef2e8fa666f36ca0",
       "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Kitco",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5",
@@ -460,36 +538,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:951bb2e6c5123d7b68",
-      "title": "Gold slips back below $3,700 as the US Dollar returns to a 21-month record high - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXdvTTkzRGM0RmVvX3A1d1A4VnY4WnlSeHMwSnZwU2dNYXJ4MzAySlZNay0yM1RKRWV2U2RnWFJXMmlVa2kzS1RqMUVrWHpmSWpYekVMMGl3UGgtZlgxQjdDQUZza29iN1hpSFF6enhBZEozRHJQUURWVWFQYkNvVEJrMDM5RzIwc2FPN1dJbm44dmQ5dkk0M1JqaFFNRkgwLU5qQzJhNzQzdURnMFJGci1mTFJzNnV1NXg1LWJwNmEzNlE?oc=5",
-      "published_at": "2026-12-16T13:19:36+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:038f926067f333b884",
-      "title": "Why Australia’s Central Bank Just Sold Half Of Its Gold Reserves - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
-      "published_at": "2026-12-16T11:34:02+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:75401e3ffd81d56d80",
-      "title": "The Coming Dollar Squeeze Could Force Gold Sales. But Is a Gold Crash Really Inevitable? - Vocal",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2RoUGF2ZFpKdnhscGhDUzZtRnVsaldCQ09sS0IzWmlpeTRBSS1LOXhzZ01YOFJOcVNvUDhMazdfcXNzcjdsU1RZXy1JSFFZcmxrU2hYN3hOdFVBNFB4M2dRSTFMbFJMcGlrWWU2anZ4RFdxdmw0VWhLUzYxaEhvYjB4b3FNbHd3MEtYUHJuS0ZiSmZTRE92dU5waTBsYU9iN0ZBMmdpZlBQa3N3NWtlbVZNNA?oc=5",
-      "published_at": "2026-12-16T11:30:15+00:00",
+      "id": "rss:b18d02f006fe28f9e0",
+      "title": "Gold Falls on Dollar Rally as Investors Weigh Fed Outlook - The Spokesman-Review",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcHJWSmJlRzNsTlVoQmgyMk9Ic2Nzc1k5NEFSa25BMXpQWVVtSk44MmszYlBHUU9WTENOZVZTeTZWYWhnaWRzc1pLZ25oWXZidVN1U0lwMmpKR3ZsWUl2eHhrUlczR05kNW9ldTNwNHh5VVJaa0NfbmJpNjdfWngteDdfaFBaRndlMnpYeEstTEdPcHlzNkRNWVdBNWZ6dw?oc=5",
+      "published_at": "2026-12-16T11:00:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -538,36 +590,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:0e94a65b1bf7d8a542",
-      "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2RsSUNNUUx1OHFoWm5NcHNpYzFXNEVyX2JVN0VtV1N5WFpyWVk4akFGcWZOaFVVTHd5NXY5OXF6NUpvVHRMbjd2X29OMGtTSkZPYWxHTm1pMzluaHlaZV8wRlhYTHJyMGpGSE1NXzRIUk1lS283NEU4Rk83Y3hDOVl1Um9RWmhVSWxiWThOS2VRdjdrZjR5aXd6aWE0TDg3eUFPV0loOUdnUHdPMjZNZ3pvMTM0NHoyRVJj?oc=5",
-      "published_at": "2026-12-16T04:02:10+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
       "id": "rss:04c22bc20affbdf17b",
       "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
       "published_at": "2026-12-16T03:48:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:5d59d80be29d14f06e",
-      "title": "January 2027 Gold Price Outlook: Three Scenarios - GoldSilver",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rU3JTNmJKdEFpS3BhVkZMV3VGdmo4Mm02UmRBQWREaVppNzNwR3pRd1BHNWpGNlg2cm8tT0QzZFRjcEhVanZDejBocHMtcnhNQVk2ZEp1WFVXTWhSNFlvZl9EMzhwTDlENGgzYjhlaXFTRGN6?oc=5",
-      "published_at": "2026-12-16T01:41:33+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -585,32 +611,6 @@
       "group": "news",
       "signal": "unknown",
       "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:cda5d21fb7291e3af1",
-      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94WkdIbVBhbkVEOWsxMmdOMmtTdEVmMEdSa1lzUGdwRWMxV0FhWTM1NDZtX2lMTWdXRnR2M0p6MHA0WGxrV1RhanVmNzJfQXJvRUdLbWlZS2Z0VXVfUmYxb25aS1BMM29yU192SnUyODBsTWhaRGRMTtIBfkFVX3lxTE9mTUdFUnljODNBTlR5VkhmS24xT3BzenBjdU9vRlZTZXlLclM3UkNZSzNXYzNZbzFfT0hmTXR2bUlkQ1NiWDNiajQtdUg2Z3JUS2dCbGJxTXF0YW1GNGp2bGNwbktsZkxnZnRreWdFODNyYzhPRjAwMktpbWF4Zw?oc=5",
-      "published_at": "2026-12-15T12:45:08+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:3b88c3ef90e7f756bb",
-      "title": "Bowman, Introductory Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "source": "美联储讲话与证词",
-      "group": "policy",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
