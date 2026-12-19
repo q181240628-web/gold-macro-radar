@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-19T14:10:28.376157+00:00",
+  "generated_at": "2026-12-19T18:25:52.258131+00:00",
   "events": [
+    {
+      "id": "rss:657efd060731ec3a97",
+      "title": "Gold Ounce Slips 2% Weekly as Local 21K Falls EGP 20 in 2026 - Sada Elbalad English",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnR2QmRySU5BNmlXMnVqNjBqMjQ1TEt6TWJCYUZ3TzNZbGhwaTVucU55TktycXpRV2JDdmVWRUp2MnlRcUVPZUNvYU5jcnFEZmhCdEZldEY4UUtjd19YTDFIWFdjX1h2Y0dWT0tXOXJmeHo3bV9UNWhjQ3Z1VGVzWnJn?oc=5",
+      "published_at": "2026-12-19T11:29:20+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:be1c7c6da8777d3175",
       "title": "Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week - BigGo Finance",
@@ -84,19 +97,6 @@
       "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high - Kitco",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5",
       "published_at": "2026-12-18T21:23:05+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:2921f4d7fb5d62ac08",
-      "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
-      "published_at": "2026-12-18T20:38:24+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -808,6 +808,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:2921f4d7fb5d62ac08",
+      "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
+      "published_at": "2026-12-17T10:30:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:4f8251a37842b65bea",
       "title": "Gold Prices Rise As Dollar Dips From Recent Highs - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbHNtVHlqT0FKQlNuRGlnTjhTS1VLVHJfMElXc3ROS0hZeXdQSFBWWFE2anNlTXZ3QU50aHY0R0NYQ0JJNHZBd0ZpNU1fSDVwY09Bc040ZnFOT3RSRDdRVGdzZDN4THQ3NUFGcnJRbWRYNFlpdnpmaVQ0S3V6UQ?oc=5",
@@ -970,7 +983,7 @@
     },
     {
       "id": "rss:f90df1d8d0c71997ed",
-      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
+      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
       "published_at": "2026-12-16T21:39:35+00:00",
       "source": "黄金与宏观新闻线索",
@@ -4625,19 +4638,6 @@
       "title": "Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting - Coinpedia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVhoS1p2anhpeW0wMnJMcnJNaEc2Y24za28waWlaQTAyUE8zMENiNjdLQUtfUGlVdHRSOVo0TmtvcEI2aVduNVI2RmQ1SGlEN2JRd0MxZ3BtYkdwNlQyS3JuT25VMHVMcXAtQ1IwTm03Y3JHNlVfa0NLRU1IYkYtQ1FNVHczRnc2VlBHeUg5SEtDNlpPelVLcFdhc2xOMXA0TTNhRnlR0gGrAUFVX3lxTE5wVXo2cy1GM0ptcVlPWk9qWjNGZXo3OGk3NkUyQ21SSlEwNnAwMXFMbEFVZGJJbVpTMC1XcHRUSHpCOHozZTRLNldwZ3F5TS1HQUpLM0cyOExQYjlucko5NU9pNExHNktKejh1SnYwaGVQd0VTR3VVSnlHWDY2Ri1ScGk2VkNxX245NUl1amVLT3A4YXZsTlJJSDRmVUd0ekQ3dFFYd2xzVXN6QQ?oc=5",
       "published_at": "2026-12-07T12:01:17+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:9f6ecf0ee1fac53035",
-      "title": "Gold retreats from three-week high ahead of Federal Reserve meeting - Economies.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2QwQW11V1F0NWVaRDR5U1RodDVIZUhsVVQ5aWpEakZKY0JwWGtGVG5xU21OWlZ2dHBxVkQ0UGlxU3BvNllVUDJmc1JocldwakI3aTU0WGZIU184RTh5RGU0Y3VfZl92dEtvSG1sNFByekNLdTZ6Wnh5bTF6QmotQnlNXzF0Sk9oai1pdWtNOTNmZ3FYYTRicDQ0TlBTdzhnb0RxdGpnWkxBaENtRDgyb0llbmUtT3I0aVBj?oc=5",
-      "published_at": "2026-12-07T11:24:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
