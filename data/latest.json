@@ -1,7 +1,29 @@
 {
   "status": "partial",
-  "generated_at": "2026-12-19T18:25:52.258131+00:00",
+  "generated_at": "2026-12-19T22:08:43.718546+00:00",
   "factors": [
+    {
+      "id": "DTWEXBGS",
+      "name": "美元广义贸易加权指数（非DXY）",
+      "category": "dollar",
+      "date": "2026-12-11",
+      "comparison_date": "2026-12-04",
+      "value": 125.16,
+      "previous": 124.589,
+      "unit": "指数",
+      "delta": 0.458,
+      "delta_unit": "%",
+      "comparison": "较前5期",
+      "signal": "neutral",
+      "reason": "较选定基准变动未达到观察阈值，不表示没有市场影响。",
+      "confidence": "中",
+      "weight": 5,
+      "material": false,
+      "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
+      "freshness_days": 8
+    },
     {
       "id": "T10YIE",
       "name": "10年期通胀盈亏平衡率",
@@ -25,56 +47,56 @@
       "freshness_days": 1
     },
     {
-      "id": "PAYEMS",
-      "name": "美国非农就业人数（总量）",
-      "category": "payroll",
-      "date": "2026-11-01",
-      "comparison_date": "2026-10-01",
-      "value": 159209.0,
-      "previous": 159215.0,
-      "unit": "千人",
-      "delta": -6.0,
-      "delta_unit": "千人",
-      "comparison": "非农就业总量月差（不是相对预期）",
+      "id": "DFEDTARU",
+      "name": "美联储目标利率上限",
+      "category": "fed_policy",
+      "date": "2026-12-19",
+      "comparison_date": "2026-12-18",
+      "value": 4.25,
+      "previous": 4.25,
+      "unit": "%",
+      "delta": 0.0,
+      "delta_unit": "百分点",
+      "comparison": "较前1期",
+      "signal": "neutral",
+      "reason": "较选定基准变动未达到观察阈值，不表示没有市场影响。",
+      "confidence": "中",
+      "weight": 5,
+      "material": false,
+      "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
+      "freshness_days": 0
+    },
+    {
+      "id": "PCEPILFE",
+      "name": "美国核心PCE同比（由季调指数计算）",
+      "category": "inflation",
+      "date": "2026-10-01",
+      "comparison_date": "2026-09-01",
+      "value": 3.261,
+      "previous": 3.142,
+      "unit": "% 同比",
+      "delta": 0.119,
+      "delta_unit": "百分点",
+      "comparison": "同比较前一期",
       "signal": "neutral",
       "reason": "较选定基准变动未达到观察阈值，不表示没有市场影响。",
       "confidence": "中",
       "weight": 4,
       "material": false,
-      "url": "https://fred.stlouisfed.org/series/PAYEMS",
+      "url": "https://fred.stlouisfed.org/series/PCEPILFE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 48
-    },
-    {
-      "id": "CPIAUCSL",
-      "name": "美国CPI同比（由季调指数计算）",
-      "category": "inflation",
-      "date": "2026-11-01",
-      "comparison_date": "2026-10-01",
-      "value": 3.733,
-      "previous": 4.081,
-      "unit": "% 同比",
-      "delta": -0.348,
-      "delta_unit": "百分点",
-      "comparison": "同比较前一期",
-      "signal": "bull",
-      "reason": "同比通胀放缓可能缓解利率压力，但是否利多取决于实际利率与市场预期。",
-      "confidence": "低",
-      "weight": 4,
-      "material": true,
-      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "source": "FRED（源自美联储/BLS/BEA等）",
-      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 48
+      "freshness_days": 79
     }
   ],
   "news": [
     {
-      "id": "rss:657efd060731ec3a97",
-      "title": "Gold Ounce Slips 2% Weekly as Local 21K Falls EGP 20 in 2026 - Sada Elbalad English",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnR2QmRySU5BNmlXMnVqNjBqMjQ1TEt6TWJCYUZ3TzNZbGhwaTVucU55TktycXpRV2JDdmVWRUp2MnlRcUVPZUNvYU5jcnFEZmhCdEZldEY4UUtjd19YTDFIWFdjX1h2Y0dWT0tXOXJmeHo3bV9UNWhjQ3Z1VGVzWnJn?oc=5",
-      "published_at": "2026-12-19T11:29:20+00:00",
+      "id": "rss:d9167ff6ae62b2e4f4",
+      "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG1qYVJUbkR0bWVMNmp5STEySHFaLUJTcFpJTzN1WkVMQVN6S2YwMXFoY2h0SVVTN0NEd3BMWElkaHU0dk9Iek5GZTdzcnBiNlZlNHVlTDR6MVdNdEFDOGxtMmlnaDF3U2YzWm1saGJzZFp5cVVuVklxVnpOdnU3LXFmclB4XzdlZExKcnBoenI3M0Jkem5RRHkwOTkxelRWU0Z1M0s0TWh6a0JEd2xKR3V3?oc=5",
+      "published_at": "2026-12-19T20:54:08+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -84,10 +106,10 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:be1c7c6da8777d3175",
-      "title": "Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YcGtRNG5mTEVlYV92Si1Rck01cjBuOHRra2hSWEFLaVdaaVUzZkpFQXhoUHF4WEpnVDVKU0NZLVJ4VTRqNXZubVJSOEZtRHg3WHFKZ2F2T3kzOE9vdWlvYTlyN2VXOGNXSmIxbmtzYVNveWxlU1E?oc=5",
-      "published_at": "2026-12-19T10:55:00+00:00",
+      "id": "rss:243c5af73d90a25d8b",
+      "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjVpNU5LNTlLNUtNX2txLU9QYm1CUTN2dWZEdnVXTlR1VzhkYVRDS0Q0dWx5YUxrd3JyVjZKUEZwOVZ3eWxNMl9XcC05Ymp4cnM0cUZrOHNCZUZDNURwMWh0cTg2a1FCN1psVXNDT3hudy1yVW44blMzNlhGeE9wWWRhT3hoTU42a3lCU1liaGxyNHk4MURLdA?oc=5",
+      "published_at": "2026-12-19T20:37:41+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -331,6 +353,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:f2840f6528b8242174",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+      "published_at": "2026-12-17T21:36:41+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:0832b8f06161efd8bc",
       "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
@@ -381,19 +416,6 @@
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:261d33f643754a3b1c",
-      "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
-      "published_at": "2026-12-16T22:14:12+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
     }
   ],
   "summary": {
@@ -404,21 +426,20 @@
     "basis": "已抓取的利率和美元历史变动，不包含市场一致预期"
   },
   "coverage": {
-    "received_series": 3,
+    "received_series": 4,
     "expected_series": 13,
     "working_feeds": 5,
     "expected_feeds": 5
   },
   "errors": [
-    "DGS10: HTTPError: HTTP Error 403: Forbidden",
     "DFII10: HTTPError: HTTP Error 403: Forbidden",
     "DGS2: HTTPError: HTTP Error 403: Forbidden",
-    "DTWEXBGS: HTTPError: HTTP Error 403: Forbidden",
-    "DFEDTARU: HTTPError: HTTP Error 403: Forbidden",
-    "VIXCLS: HTTPError: HTTP Error 403: Forbidden",
+    "DGS10: HTTPError: HTTP Error 403: Forbidden",
     "DCOILWTICO: HTTPError: HTTP Error 403: Forbidden",
+    "VIXCLS: HTTPError: HTTP Error 403: Forbidden",
     "ICSA: HTTPError: HTTP Error 403: Forbidden",
     "UNRATE: HTTPError: HTTP Error 403: Forbidden",
-    "PCEPILFE: HTTPError: HTTP Error 403: Forbidden"
+    "PAYEMS: HTTPError: HTTP Error 403: Forbidden",
+    "CPIAUCSL: HTTPError: HTTP Error 403: Forbidden"
   ]
 }
