@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-19T07:54:42.432738+00:00",
+  "generated_at": "2026-12-19T14:10:28.376157+00:00",
   "events": [
+    {
+      "id": "rss:be1c7c6da8777d3175",
+      "title": "Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YcGtRNG5mTEVlYV92Si1Rck01cjBuOHRra2hSWEFLaVdaaVUzZkpFQXhoUHF4WEpnVDVKU0NZLVJ4VTRqNXZubVJSOEZtRHg3WHFKZ2F2T3kzOE9vdWlvYTlyN2VXOGNXSmIxbmtzYVNveWxlU1E?oc=5",
+      "published_at": "2026-12-19T10:55:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:4b8ffac92157d0198c",
+      "title": "Gold ETFs pulled in $50 billion from U.S. investors in 2025 while bar and coin demand fell 25% - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CMjM1dlhzRUhRMlZfMEdfSkJnS3BVR2RJRGFtOFdUaTlXTUE3UU1XbDQ5eEZkR1ZuOWVqOTg3MFFwZUVXeEo0V0Zld3BlcVNoZm9uY184RkNiR20yYVpxdUxVcXN4TXpHVWE5a3JwRmE0bkhzdkFMbDAzVQ?oc=5",
+      "published_at": "2026-12-19T10:50:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:c7749af4949db5d140",
       "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? - Livemint",
@@ -587,19 +613,6 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "rss:0832b8f06161efd8bc",
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "published_at": "2026-12-17T19:08:37+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
       "id": "rss:ef5ae9d00696029ebd",
       "title": "Gold Surges Amid Dip-Buying, Risk-On Sentiment In U.S. Equities - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSlI1b0puZFpuQ1dsQTFlMmdkaXN3UWxLeVR0ZHFyVi0yc0ZScmhRSFJmRjJZYzRHWkY2T0RWd3hOc21heUFQblhlNFFiX2wwMWQwTFB1XzZrbHhPNkdDQmVZcWJWSDI5dTJHSm1NY3otMEtUM01FWHpfRXF0RVl0VTEwRVZtZFk5dk1ESVVpRQ?oc=5",
@@ -643,6 +656,19 @@
       "title": "Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street - Kitco",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjFrcjAwR0I4MFlqMzlOak1pQmJwa0h2ZU5zRFptMlRUbWpmdlVVWDFNNTdGVzhWaDVqT1dqQnlfVXJkal9rQm14ZmZ0UzZHYWxBU3VlVndia2xESUw4Rnc3RFN6dXlBTWNUTU1PNURUX3FwVm9nWl94YWlUMEV2X25DLUwzcllxU1ppWU9rS0dFeDFDNE9wd0UxMjJRZFEwcW1DZ0tURjUxczE2Z0RmMGx1UGVONVU?oc=5",
       "published_at": "2026-12-17T17:05:21+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:0832b8f06161efd8bc",
+      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+      "published_at": "2026-12-17T16:33:48+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -4612,32 +4638,6 @@
       "title": "Gold retreats from three-week high ahead of Federal Reserve meeting - Economies.com",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2QwQW11V1F0NWVaRDR5U1RodDVIZUhsVVQ5aWpEakZKY0JwWGtGVG5xU21OWlZ2dHBxVkQ0UGlxU3BvNllVUDJmc1JocldwakI3aTU0WGZIU184RTh5RGU0Y3VfZl92dEtvSG1sNFByekNLdTZ6Wnh5bTF6QmotQnlNXzF0Sk9oai1pdWtNOTNmZ3FYYTRicDQ0TlBTdzhnb0RxdGpnWkxBaENtRDgyb0llbmUtT3I0aVBj?oc=5",
       "published_at": "2026-12-07T11:24:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:360cb62c204b56269b",
-      "title": "Spot Gold Retreats Below $3,800 Ahead of Federal Reserve Decision and US Inflation Data - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbm5vVmowUHZKc2xybkI1WXBVVldGTzhEaW55VDVMQnAwbU01YkRtcFgwR0RHTUQ0eFlrcTNiSU5oM1VhR0VVeFdSdmF6RGZnaU5yQXNCX2ZIMG9raHMwbnBfMjFZbDhTNEd4T3JfdllwUGRaLXRfNnNVYTYyaWtJUw?oc=5",
-      "published_at": "2026-12-07T10:43:15+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:f144cf1266f291bf48",
-      "title": "Gold Falls 0.7% as Investors Assess Federal Reserve Rate Outlook Ahead of December Meeting - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmN3dFJTV1M0R296b2tmZUh5R1kzUWFtQ2VZM2JRSEJqLXdCU0w0TEpPYjh1dFZIMzlXMnQwRURROFZpV1daOGRrTFhqbGNnMWdfbzRDcnpoRTNpVUM0bGZac1ZGS1hCdVc1QVRSN2l4QlJ4SFZJbHoxQTAwX0hSdjg2bG9TY0l1VHZoQUV3WElwc2taS01WWktR?oc=5",
-      "published_at": "2026-12-07T10:41:06+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
