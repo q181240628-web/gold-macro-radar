@@ -1,11 +1,24 @@
 {
-  "generated_at": "2026-12-19T02:10:34.720772+00:00",
+  "generated_at": "2026-12-19T07:54:42.432738+00:00",
   "events": [
+    {
+      "id": "rss:c7749af4949db5d140",
+      "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR1VfczNXWHFtVllSRnlaR3Z6RF81Rk53XzdWdVE0MVd2M3ZndUhiTk5MRWlMdWNNanlkTmRRclNqT3pQb05fcGhCTzhaT0lsZEdLenNZLVloeHg4SWEtVjQ1YzFlY1FGaGx0WnNtdUphdmIyOTU5T2tJQlRqcVBnZ01QRkZGZmZucEV1dUFoVXNuSE96S2s1RDVIX2pfVEZlaGNwcGJ6em5ueGdDWWFPVXVhYU0xRmFlcXJqMF9OeE1FQ2stU2t6OFFWRWxpSzFRWVVUdmNUV2NodlZFNGRmZGFUV1d3TmhfTmlmTVlEZktKN3N2T3pWdjh1NGxaTDFhek84WE5tMzNoUGhWQU9iZU5R0gGXAkFVX3lxTE9KNURzYks5Y1VFRE0ydEtYb3RjTi1Pcm1CWFRDUXloSUc2NzBqTm5PeUI1NjRvTVNIdGNzS1dxWHNFaWdWRzVOR0RiSHpCM2pmQnVqSmhaamJKOFpxNm9PcUtfSU9KOHNYaVN3OGZKbzNBYW5RNmduYnJOQUZ6TVJPVGx3Z1ZjNUd0S3oxeFZvS21iNEhodmNQSWM5SVlub0FIbGlBU2xSZlV6WXNOZkNoVGxfbVFwVzhfdDEwNmpndDRsbmNpTnlVdXhUQTlhdVdKd2JKRjA2MUFuOXpRd2I4MFZ5SThDZE9veFV6X2dONmxpSmJsQlVvTWlERV9ZX0hoZkhLWFI5a2UzSkxmTmVkZ2Vac2R4dw?oc=5",
+      "published_at": "2026-12-19T06:56:40+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:1dc9ef99ceb19242d7",
       "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
-      "published_at": "2026-12-19T01:08:03+00:00",
+      "published_at": "2026-12-19T02:21:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -406,7 +419,7 @@
     },
     {
       "id": "rss:7391ab85faf93adde6",
-      "title": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5",
       "published_at": "2026-12-18T03:26:00+00:00",
       "source": "黄金与宏观新闻线索",
@@ -4625,19 +4638,6 @@
       "title": "Gold Falls 0.7% as Investors Assess Federal Reserve Rate Outlook Ahead of December Meeting - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmN3dFJTV1M0R296b2tmZUh5R1kzUWFtQ2VZM2JRSEJqLXdCU0w0TEpPYjh1dFZIMzlXMnQwRURROFZpV1daOGRrTFhqbGNnMWdfbzRDcnpoRTNpVUM0bGZac1ZGS1hCdVc1QVRSN2l4QlJ4SFZJbHoxQTAwX0hSdjg2bG9TY0l1VHZoQUV3WElwc2taS01WWktR?oc=5",
       "published_at": "2026-12-07T10:41:06+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:b056930a8690332769",
-      "title": "Gold Dips From Two-week Highs Ahead Of Fed Meeting - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mc1JSay1FQVJsUGUtUGFveDRhNm91X3NvbWlTdkNTbFU0dFBFWUhUVVlWV2RnNXZHOTJqZUxtRFlyV0dCU1UzRmxwSmdNTUdXS2FjdnNlb1FkdXNOYzAzanB6cWctWmRvZnItbS05X0YzVDE5SGlCV3JiMlQ2cW8?oc=5",
-      "published_at": "2026-12-07T10:12:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
