@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:57:38.074531+00:00",
+  "generated_at": "2026-12-20T06:19:35.199306+00:00",
   "events": [
     {
       "id": "rss:4bd49af7ccbe8ca187",
@@ -418,6 +418,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:d286667c28c1cc7677",
+      "title": "My Outlook for Gold in 2027 - Robin J Brooks | Substack",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Wm1JQWFpR3BCdHR2cU83M0lvTE1LeWNzQ3BGelJOem1PZHNPMDMybXJIVVR2cEFxbU8wTl9haWxFUWZSV3NOYml2NEdkcEZGejN4UlNjZHJkdW5QNWtjZE42NklXdjRyVEFUNENGMzA?oc=5",
+      "published_at": "2026-12-18T10:02:06+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:75c4198b861bdd8e44",
       "title": "Gold Set For Second Weekly Fall On Hawkish Fed Expectations - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWZ4c3dhcUZOMGRCQ1JZVGdqVURkZEVnTzhrYzlaeUx1QjFUUndSQmMtbjRTZFVNenBVWk1WMTV3VjVEeV95eVpRY3BqX1h6aW95UW5abXFjNUpXTG1BQlZJMjIxQno1MXNHQXJxNGc5MVpLNU5adDBfMTBCeUZtLW00Vl9JVGJJR2tsWg?oc=5",
@@ -627,7 +640,7 @@
     },
     {
       "id": "rss:f2840f6528b8242174",
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
       "published_at": "2026-12-17T21:36:41+00:00",
       "source": "黄金与宏观新闻线索",
@@ -747,6 +760,19 @@
       "title": "Gold Ticked Up, But The Fed Kept A Lid On Gains - Finimize",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGFRTlFqOWxpQzduTU84ZWhxb1RtV1MycFg5TWo4LXQ0UGNrRjVpTU9ub0YzUjNmZWktdURrQmo3cnBfWGVaREhaT0dNR1BoY3lJU2tiQzhpcHlkQXp3RWthZ1pxay1CNUVjeFNraGdTeFgtOFFkb0w2anZKT2xubQ?oc=5",
       "published_at": "2026-12-17T15:38:53+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:bf6738cf56acc3f8b0",
+      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDhISzZSZGtKaXUwaC1EZmgyUjBvcDFvd0RHOW5yeFFqdXFXbWJ3ZV9ON00yeS04YXpEOG81X2lkQlhsU2xPa045d3hoWFRTRzNfMUZySGw1eGlReGdHYS1xU3I1MmwzTkZCRENRa0RKN0dhR2hqY2RYb1hfeklTY3MzOURibktUZWhUVW5ETUdmT3BHeFpjWnpEYkd4OUNYeDJaRFJPVWVHb1BKMFhF?oc=5",
+      "published_at": "2026-12-17T15:34:36+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -977,24 +1003,6 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "obs:DFII10:2026-12-17:2.86",
-      "title": "美国10年期TIPS实际收益率出现显著变化",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "observation_date": "2026-12-17",
-      "source": "FRED（源自美联储/BLS/BEA等）",
-      "url": "https://fred.stlouisfed.org/series/DFII10",
-      "signal": "bear",
-      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
-      "kind": "metric",
-      "confidence": "中",
-      "value": 2.86,
-      "previous": 2.8,
-      "delta": 0.06,
-      "delta_unit": "百分点",
-      "comparison": "较前5期",
-      "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
-    },
-    {
       "id": "obs:VIXCLS:2026-12-17:20.38",
       "title": "VIX恐慌指数出现显著变化",
       "published_at": "2026-12-17T00:00:00+00:00",
@@ -1009,6 +1017,24 @@
       "previous": 26.23,
       "delta": -22.303,
       "delta_unit": "%",
+      "comparison": "较前5期",
+      "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
+    },
+    {
+      "id": "obs:DFII10:2026-12-17:2.86",
+      "title": "美国10年期TIPS实际收益率出现显著变化",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "observation_date": "2026-12-17",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "signal": "bear",
+      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
+      "kind": "metric",
+      "confidence": "中",
+      "value": 2.86,
+      "previous": 2.8,
+      "delta": 0.06,
+      "delta_unit": "百分点",
       "comparison": "较前5期",
       "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
     },
@@ -4617,32 +4643,6 @@
       "title": "Silver Falls More Than Gold Ahead of the Fed Meeting - GoldSilver",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTJaa3BUNWo3OTBYSGw5YVA1T3psTDlFUF95SmpNb3dNMVRRcTJ6dU05Z0xnUi1PQk4ySnF1cE9sUHEyck9feWpONEdOdUI4WlF4TGExclU3SUdSYTZLbmZDZHR2R3huVlpoazhoakZTWjFkYXd2ZzBDbk9WeFlLejBna1Zkc2RsOUpvRXUxX2xVSThKd0ttaWNWUkttZw?oc=5",
       "published_at": "2026-12-07T14:11:36+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:6fe8bee0e2709a3ed4",
-      "title": "Gold and the Fed: What Matters Beyond the Rate Decision - GoldSilver",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3p6bkRQRXBNODVQSi1ZSDdHbE1yTzN5b19aUjR4cjFyQ1R6cDJicXVhLXF6M2w0WHNhLXhwbGFrci1aV0o1b3hUeGFkdzBIcVNJWXhtTjM1ckVZQVp1M19vRlJkemNaQjBWY0dtMTNNY3FLYzJBV3drcjRpTUV0VER5U01mUjV1WEdaUy0zd2RkOFB3VFByY1dtbUdmQUF3TEE?oc=5",
-      "published_at": "2026-12-07T14:08:33+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:09c6b382ca99eb65c8",
-      "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5",
-      "published_at": "2026-12-07T14:02:07+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
