@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T18:22:30.084017+00:00",
+  "generated_at": "2026-12-20T22:23:43.678386+00:00",
   "events": [
     {
       "id": "rss:8e500ceaeebe4bfbf1",
       "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-      "published_at": "2026-12-20T17:21:28+00:00",
+      "published_at": "2026-12-20T21:05:29+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -54,6 +54,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:243c5af73d90a25d8b",
+      "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjVpNU5LNTlLNUtNX2txLU9QYm1CUTN2dWZEdnVXTlR1VzhkYVRDS0Q0dWx5YUxrd3JyVjZKUEZwOVZ3eWxNMl9XcC05Ymp4cnM0cUZrOHNCZUZDNURwMWh0cTg2a1FCN1psVXNDT3hudy1yVW44blMzNlhGeE9wWWRhT3hoTU42a3lCU1liaGxyNHk4MURLdA?oc=5",
+      "published_at": "2026-12-20T02:44:15+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:c0471b1ccc90be840b",
       "title": "Australia Sells 1/2 Its Gold Reserves Amid US Dollar Strength - SD Bullion",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3BXdUc3Wi1VLVZXbFZFSnh0RmQ0M2RQTmhWdlN4MEVvME1KOWh2eDdHNm4xaTRxek9oSjR1YU5POGhON2dyd1R1bS13dVNQZndRck90ZHU4RnVDVURJVWduSThxMnNJM19oZERJcjlCZllVem54c0lCTWNTVDFHR1ptOS1EM0E?oc=5",
@@ -84,19 +97,6 @@
       "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG1qYVJUbkR0bWVMNmp5STEySHFaLUJTcFpJTzN1WkVMQVN6S2YwMXFoY2h0SVVTN0NEd3BMWElkaHU0dk9Iek5GZTdzcnBiNlZlNHVlTDR6MVdNdEFDOGxtMmlnaDF3U2YzWm1saGJzZFp5cVVuVklxVnpOdnU3LXFmclB4XzdlZExKcnBoenI3M0Jkem5RRHkwOTkxelRWU0Z1M0s0TWh6a0JEd2xKR3V3?oc=5",
       "published_at": "2026-12-19T20:54:08+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:243c5af73d90a25d8b",
-      "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjVpNU5LNTlLNUtNX2txLU9QYm1CUTN2dWZEdnVXTlR1VzhkYVRDS0Q0dWx5YUxrd3JyVjZKUEZwOVZ3eWxNMl9XcC05Ymp4cnM0cUZrOHNCZUZDNURwMWh0cTg2a1FCN1psVXNDT3hudy1yVW44blMzNlhGeE9wWWRhT3hoTU42a3lCU1liaGxyNHk4MURLdA?oc=5",
-      "published_at": "2026-12-19T20:37:41+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -1068,24 +1068,6 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
-      "id": "obs:DFII10:2026-12-17:2.86",
-      "title": "美国10年期TIPS实际收益率出现显著变化",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "observation_date": "2026-12-17",
-      "source": "FRED（源自美联储/BLS/BEA等）",
-      "url": "https://fred.stlouisfed.org/series/DFII10",
-      "signal": "bear",
-      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
-      "kind": "metric",
-      "confidence": "中",
-      "value": 2.86,
-      "previous": 2.8,
-      "delta": 0.06,
-      "delta_unit": "百分点",
-      "comparison": "较前5期",
-      "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
-    },
-    {
       "id": "obs:VIXCLS:2026-12-17:20.38",
       "title": "VIX恐慌指数出现显著变化",
       "published_at": "2026-12-17T00:00:00+00:00",
@@ -1100,6 +1082,24 @@
       "previous": 26.23,
       "delta": -22.303,
       "delta_unit": "%",
+      "comparison": "较前5期",
+      "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
+    },
+    {
+      "id": "obs:DFII10:2026-12-17:2.86",
+      "title": "美国10年期TIPS实际收益率出现显著变化",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "observation_date": "2026-12-17",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "signal": "bear",
+      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
+      "kind": "metric",
+      "confidence": "中",
+      "value": 2.86,
+      "previous": 2.8,
+      "delta": 0.06,
+      "delta_unit": "百分点",
       "comparison": "较前5期",
       "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
     },
