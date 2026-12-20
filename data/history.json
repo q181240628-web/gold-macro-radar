@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-19T22:08:43.718546+00:00",
+  "generated_at": "2026-12-20T00:57:38.074531+00:00",
   "events": [
+    {
+      "id": "rss:4bd49af7ccbe8ca187",
+      "title": "Gold Lost a Third of Its Value. HSBC Finds Something Remarkable Beneath the Surface - The Dark Side Of The Boom",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVFtTUJoVldKeEhicDB1bXJwb3ZiSXFtTFlXTFVxOS1YRXh5bk9zSXphNkIwWVd4dEo0Y3RNSG96UXc0dVIyY1JNU1o2OHo1Q295WElHZFRVQ256WGI4TGd6UnJITE5nWFZtZWU0RXRySWRyUGs1TjNTTExMTGtPRGphY1hiQQ?oc=5",
+      "published_at": "2026-12-20T00:30:36+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:d9167ff6ae62b2e4f4",
       "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
@@ -962,6 +975,24 @@
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "obs:DFII10:2026-12-17:2.86",
+      "title": "美国10年期TIPS实际收益率出现显著变化",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "observation_date": "2026-12-17",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "signal": "bear",
+      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
+      "kind": "metric",
+      "confidence": "中",
+      "value": 2.86,
+      "previous": 2.8,
+      "delta": 0.06,
+      "delta_unit": "百分点",
+      "comparison": "较前5期",
+      "disclaimer": "仅比较已公布历史值，不是实际值与分析师一致预期之差。"
     },
     {
       "id": "obs:VIXCLS:2026-12-17:20.38",
@@ -4616,32 +4647,6 @@
       "group": "news",
       "signal": "unknown",
       "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:b7baea3c1bf5afb320",
-      "title": "Gold eases after touching two-week high, Fed meeting in spotlight - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWVXci1RZW5rZy1zb0VoWTdIUkRCWW9LVXZPaFhuOU5UcFIxQ20taFI2cEVBRmFoSnNKOWNPb2k3bTU4UEU4UXR4X0w4dWVVdnduOExzX3ktUFlQaTgwVEhmZmJBeGRDMXJEaGZldG5xZWxkbDh3TkxFa2ltT0JPRW4ySlhGVUtDaW5IUUdVRXFSSlUySmZidFp1eXgycmxzUnpQVUc2R3VWUm52YV9GcFBB?oc=5",
-      "published_at": "2026-12-07T13:48:30+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:4183d00ba87183dd52",
-      "title": "Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI? - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3E2TWRFUG5fNVpJck4yTW5KZTBTQW1WX0VMdFFsdkdGRFZyUTZpakotZHpmQ0o1VEk5amVWMVJOc2lNMnpFNTB3VU9oNFFLY1VQVGFfS2hLNmF0STM3ZVRMZHB0RmxKQ1ZwRFdHa0l6T0M3YjgzQmJxZkphSzNMUTU2YnRwbDJQN3VGWHFYMy1OWHVoNDJta0JEYThKUkZKaXEwUVB0WFZNU3VDYU84TG9UREl1MmJP?oc=5",
-      "published_at": "2026-12-07T13:33:46+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"

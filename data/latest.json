@@ -1,7 +1,29 @@
 {
   "status": "partial",
-  "generated_at": "2026-12-19T22:08:43.718546+00:00",
+  "generated_at": "2026-12-20T00:57:38.074531+00:00",
   "factors": [
+    {
+      "id": "DFII10",
+      "name": "美国10年期TIPS实际收益率",
+      "category": "real_rate",
+      "date": "2026-12-17",
+      "comparison_date": "2026-12-10",
+      "value": 2.86,
+      "previous": 2.8,
+      "unit": "%",
+      "delta": 0.06,
+      "delta_unit": "百分点",
+      "comparison": "较前5期",
+      "signal": "bear",
+      "reason": "收益率走高通常提高持金机会成本；若来自财政信用风险，关系可能反转。",
+      "confidence": "中",
+      "weight": 5,
+      "material": true,
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
+      "freshness_days": 3
+    },
     {
       "id": "DTWEXBGS",
       "name": "美元广义贸易加权指数（非DXY）",
@@ -22,7 +44,29 @@
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 8
+      "freshness_days": 9
+    },
+    {
+      "id": "VIXCLS",
+      "name": "VIX恐慌指数",
+      "category": "vix",
+      "date": "2026-12-17",
+      "comparison_date": "2026-12-10",
+      "value": 20.38,
+      "previous": 26.23,
+      "unit": "指数",
+      "delta": -22.303,
+      "delta_unit": "%",
+      "comparison": "较前5期",
+      "signal": "mixed",
+      "reason": "VIX大幅变动说明风险情绪变化；避险买盘与流动性抛售可能同时出现。",
+      "confidence": "高",
+      "weight": 2,
+      "material": true,
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
+      "freshness_days": 3
     },
     {
       "id": "T10YIE",
@@ -44,29 +88,51 @@
       "url": "https://fred.stlouisfed.org/series/T10YIE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 2
     },
     {
-      "id": "DFEDTARU",
-      "name": "美联储目标利率上限",
-      "category": "fed_policy",
-      "date": "2026-12-19",
-      "comparison_date": "2026-12-18",
-      "value": 4.25,
-      "previous": 4.25,
+      "id": "UNRATE",
+      "name": "美国失业率",
+      "category": "unemployment",
+      "date": "2026-11-01",
+      "comparison_date": "2026-10-01",
+      "value": 4.0,
+      "previous": 4.1,
       "unit": "%",
-      "delta": 0.0,
+      "delta": -0.1,
       "delta_unit": "百分点",
       "comparison": "较前1期",
       "signal": "neutral",
       "reason": "较选定基准变动未达到观察阈值，不表示没有市场影响。",
       "confidence": "中",
-      "weight": 5,
+      "weight": 4,
       "material": false,
-      "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+      "url": "https://fred.stlouisfed.org/series/UNRATE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 0
+      "freshness_days": 49
+    },
+    {
+      "id": "CPIAUCSL",
+      "name": "美国CPI同比（由季调指数计算）",
+      "category": "inflation",
+      "date": "2026-11-01",
+      "comparison_date": "2026-10-01",
+      "value": 3.733,
+      "previous": 4.081,
+      "unit": "% 同比",
+      "delta": -0.348,
+      "delta_unit": "百分点",
+      "comparison": "同比较前一期",
+      "signal": "bull",
+      "reason": "同比通胀放缓可能缓解利率压力，但是否利多取决于实际利率与市场预期。",
+      "confidence": "低",
+      "weight": 4,
+      "material": true,
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "source": "FRED（源自美联储/BLS/BEA等）",
+      "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
+      "freshness_days": 49
     },
     {
       "id": "PCEPILFE",
@@ -88,10 +154,23 @@
       "url": "https://fred.stlouisfed.org/series/PCEPILFE",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 79
+      "freshness_days": 80
     }
   ],
   "news": [
+    {
+      "id": "rss:4bd49af7ccbe8ca187",
+      "title": "Gold Lost a Third of Its Value. HSBC Finds Something Remarkable Beneath the Surface - The Dark Side Of The Boom",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVFtTUJoVldKeEhicDB1bXJwb3ZiSXFtTFlXTFVxOS1YRXh5bk9zSXphNkIwWVd4dEo0Y3RNSG96UXc0dVIyY1JNU1o2OHo1Q295WElHZFRVQ256WGI4TGd6UnJITE5nWFZtZWU0RXRySWRyUGs1TjNTTExMTGtPRGphY1hiQQ?oc=5",
+      "published_at": "2026-12-20T00:30:36+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:d9167ff6ae62b2e4f4",
       "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
@@ -123,32 +202,6 @@
       "title": "Gold ETFs pulled in $50 billion from U.S. investors in 2025 while bar and coin demand fell 25% - Fortune",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CMjM1dlhzRUhRMlZfMEdfSkJnS3BVR2RJRGFtOFdUaTlXTUE3UU1XbDQ5eEZkR1ZuOWVqOTg3MFFwZUVXeEo0V0Zld3BlcVNoZm9uY184RkNiR20yYVpxdUxVcXN4TXpHVWE5a3JwRmE0bkhzdkFMbDAzVQ?oc=5",
       "published_at": "2026-12-19T10:50:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:c7749af4949db5d140",
-      "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR1VfczNXWHFtVllSRnlaR3Z6RF81Rk53XzdWdVE0MVd2M3ZndUhiTk5MRWlMdWNNanlkTmRRclNqT3pQb05fcGhCTzhaT0lsZEdLenNZLVloeHg4SWEtVjQ1YzFlY1FGaGx0WnNtdUphdmIyOTU5T2tJQlRqcVBnZ01QRkZGZmZucEV1dUFoVXNuSE96S2s1RDVIX2pfVEZlaGNwcGJ6em5ueGdDWWFPVXVhYU0xRmFlcXJqMF9OeE1FQ2stU2t6OFFWRWxpSzFRWVVUdmNUV2NodlZFNGRmZGFUV1d3TmhfTmlmTVlEZktKN3N2T3pWdjh1NGxaTDFhek84WE5tMzNoUGhWQU9iZU5R0gGXAkFVX3lxTE9KNURzYks5Y1VFRE0ydEtYb3RjTi1Pcm1CWFRDUXloSUc2NzBqTm5PeUI1NjRvTVNIdGNzS1dxWHNFaWdWRzVOR0RiSHpCM2pmQnVqSmhaamJKOFpxNm9PcUtfSU9KOHNYaVN3OGZKbzNBYW5RNmduYnJOQUZ6TVJPVGx3Z1ZjNUd0S3oxeFZvS21iNEhodmNQSWM5SVlub0FIbGlBU2xSZlV6WXNOZkNoVGxfbVFwVzhfdDEwNmpndDRsbmNpTnlVdXhUQTlhdVdKd2JKRjA2MUFuOXpRd2I4MFZ5SThDZE9veFV6X2dONmxpSmJsQlVvTWlERV9ZX0hoZkhLWFI5a2UzSkxmTmVkZ2Vac2R4dw?oc=5",
-      "published_at": "2026-12-19T06:56:40+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:ecf7432d2ec40a5584",
-      "title": "Spot gold falls 1% on Dec 18 as dollar and bond yields rise - Nation Thailand",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YeWljclN4U2REMHBDTHkxR1RoaWtuazNpMGZpVGJYRjRmWFVmb1pXUUQtVWdaRklIVEJsZU81aERrajNZcnQ1dnF0TW91T0JnS2dnbFVTdnZadThJQ09SUzdqR19IN0ptZGstZXJZRExGcTRpRnc?oc=5",
-      "published_at": "2026-12-19T00:02:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -253,6 +306,19 @@
       "title": "Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNxelViS002T0FRczg2NWV4cXFQVF9qcjl0cVVFUTcwVFZreWJuc1lad0M1UzRWOURwYkRBM1dzQTJOdW96c1IwbVdQVmtuS0hIRllwZnFiZ20talpBNExnbTVzSVkxajZkY0o3MTJGVGYwMGZycDNKYTZhM1B3MWFvSjZMdERUYmQ2MHJUdE1Tb2QySEhPMWxHUGZOZE82X3dsYnhNd1EzaUFhOGlDNkJLeEZuMXJwMGVqcDV3?oc=5",
       "published_at": "2026-12-18T13:39:58+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:611960740cb245f796",
+      "title": "Gold Extends Losses as Markets Anticipate Further US Monetary Tightening - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVdZTDdvM05kblpsMC1WQTRkQzd2RFpBZlgwb09VVWpMVzJoRTFpT1Z3YlhCMUJlVEN3UmwzR0NYZElJVUdXelRoUzYyWkxvRUZqZ0dlZmNxQXJlYlF1SHR4bHBJc3hacm95bHpicjVEVjhXSnhReXRJTExyR3duTzRwYkhkeHVkZDd1c2VHdEI?oc=5",
+      "published_at": "2026-12-18T10:05:17+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -379,6 +445,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:bf67629af9e341121e",
+      "title": "Dollar's Big DXY Rebound Cuts Gold's 15% Annual Loss in Half for UK, Euro Investors - BullionVault",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDJmZWwxY191ZUhKanJ0T204S3FHMmYzaXdWYW1RZ1AxS2J2UWxuZVlCdTJCbnJic0NoVV8tTVFUMDVJTlQxRTMzTXFiWGthWmFpeE5ZdkJPdDdfTWZOMVdMV1hOTlVnUDBTNDJOQ0pFMDZvZ25ERWtZQkFtVHJKYWpQelNZcGg3V084OEUyUV9ZWF9MZkQ5Sm5Ldw?oc=5",
+      "published_at": "2026-12-17T16:26:41+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:2921f4d7fb5d62ac08",
       "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around - WSJ",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
@@ -403,43 +482,27 @@
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:ba70c832de3c8a4e68",
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
-      "published_at": "2026-12-17T05:21:31+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
     }
   ],
   "summary": {
     "signal": "unknown",
     "reason": "关键市场因子尚不足两个显著有效观测，不能确认共同方向。",
     "bull_weight": 0,
-    "bear_weight": 0,
+    "bear_weight": 5,
     "basis": "已抓取的利率和美元历史变动，不包含市场一致预期"
   },
   "coverage": {
-    "received_series": 4,
+    "received_series": 7,
     "expected_series": 13,
     "working_feeds": 5,
     "expected_feeds": 5
   },
   "errors": [
-    "DFII10: HTTPError: HTTP Error 403: Forbidden",
     "DGS2: HTTPError: HTTP Error 403: Forbidden",
     "DGS10: HTTPError: HTTP Error 403: Forbidden",
     "DCOILWTICO: HTTPError: HTTP Error 403: Forbidden",
-    "VIXCLS: HTTPError: HTTP Error 403: Forbidden",
     "ICSA: HTTPError: HTTP Error 403: Forbidden",
-    "UNRATE: HTTPError: HTTP Error 403: Forbidden",
-    "PAYEMS: HTTPError: HTTP Error 403: Forbidden",
-    "CPIAUCSL: HTTPError: HTTP Error 403: Forbidden"
+    "DFEDTARU: HTTPError: HTTP Error 403: Forbidden",
+    "PAYEMS: HTTPError: HTTP Error 403: Forbidden"
   ]
 }
