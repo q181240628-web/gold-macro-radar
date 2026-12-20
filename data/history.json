@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-20T13:18:59.263224+00:00",
+  "generated_at": "2026-12-20T18:22:30.084017+00:00",
   "events": [
+    {
+      "id": "rss:8e500ceaeebe4bfbf1",
+      "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
+      "published_at": "2026-12-20T17:21:28+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:22f71d6e1ec1f3dee6",
       "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week - The Times of India",
@@ -4630,19 +4643,6 @@
       "title": "Gold Prices Face New Test: Fed Decision and Inflation Data Imminent - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUzhUUlNLQ3ZrZUtQajYxUTBkRWFlUXJ3UU9weG1aSk80VzVXUTRuNENQNHZkcmpTNHZkMGo1UExnbGczV2RwZ2NKVHh2YUN4blR6MmxxUWRtS29aREZ0M0J3ejhkYlBDb2xyME1GU09hNlkwXzVuNzZsbFhjaFFnOXNPQnVnX0plYnRINi1qelZPUHpUbDNmZ2pOREFYOGFiNEMw?oc=5",
       "published_at": "2026-12-07T16:52:44+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:7602d55928d784901b",
-      "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6d9IByAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6dw?oc=5",
-      "published_at": "2026-12-07T16:45:05+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
