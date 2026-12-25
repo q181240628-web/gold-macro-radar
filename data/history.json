@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-25T17:45:13.433969+00:00",
+  "generated_at": "2026-12-25T22:54:56.770063+00:00",
   "events": [
+    {
+      "id": "rss:3833158a3ab317c439",
+      "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
+      "published_at": "2026-12-25T22:21:55+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:2b2a5037e7a6ba532c",
       "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027 - Nasdaq",
@@ -205,6 +218,19 @@
       "group": "news",
       "signal": "unknown",
       "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:2ab9703599987c13d4",
+      "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path - Advisor Perspectives",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xLcHluWlBHWUFPc1RWNWgtYW94UUkxdWxNbTNxbkpLaVJLbk1ORGtvMGtOY1NIT0JGaTB1aVd0NXhQNEk5M3ZYby1yeVRkLTFRd19OWEdpSHBSYTQ2SjZQYkRBNjVVdjltQTVndlZOWl9ldlVvbnlBXzJiOXhTS2lHMzZkRW9SS1dTZDBobXFUZF80OE1sbU5heTRVTGdTSmdrUWgzczFUSDd4ME1jWXdyWQ?oc=5",
+      "published_at": "2026-12-24T14:47:07+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "mixed",
+      "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
@@ -4631,32 +4657,6 @@
       "group": "news",
       "signal": "mixed",
       "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:9322e16d7c59ae881b",
-      "title": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus - ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGVkUkNkb2I2SkxoLXZaeU5PWks4a2tLSkdobWFzbVlfTkV1TVdqRVZCOWZVVjhaLVVGQ1dkZmxCc1pLNF9PNTN6SkN0Mm85cl9iVkpaXzV3aWphNlVtd3FQUUxQSG54Tk8xbWJIZW5VQThmQXhBdXh2Nkw5NmJ4bk9yVWRtQlNOWUo5QTF1eVZ4d3BZUEtlQ29JRQ?oc=5",
-      "published_at": "2026-12-14T12:22:43+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:0b740b5e50b2df4a08",
-      "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmhRY0VraENQOEttWmdnMzcyT21UZS13MGRMalg3YzR2MWEzcjNCdUNLNURvSWEw?oc=5",
-      "published_at": "2026-12-14T10:01:33+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
