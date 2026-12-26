@@ -1,11 +1,24 @@
 {
-  "generated_at": "2026-12-25T22:54:56.770063+00:00",
+  "generated_at": "2026-12-26T02:59:49.086559+00:00",
   "events": [
+    {
+      "id": "rss:3eef8a6ac99e5d47dd",
+      "title": "Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KREJMUlNVOWNFYXo2ZEFwVjB0M01oUGNCUmI1VV9DNXRMeDNBdy1oVHVCRnFoa0dSVDdCSUtvWnR0OWU5cFdTUTNkeGRsYnBuMEItRHYzUWhtbldxN2tfSW93cjVYZFFBQWxSamhxbGxJYTN5a1E?oc=5",
+      "published_at": "2026-12-26T00:55:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:3833158a3ab317c439",
       "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-      "published_at": "2026-12-25T22:21:55+00:00",
+      "published_at": "2026-12-26T00:26:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -4644,19 +4657,6 @@
       "group": "news",
       "signal": "unknown",
       "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:c375b871494b2ab42e",
-      "title": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjV2Sm9weUNfUy1NOUVyRFRVN1pDVmo4QlkxZHoxU0hYY1dzaU5vT0N1VlVUUTJsUTB3LTNjVXlBdHBicWQtZWR5MXExZWpobDRyZTgtLW1wbXlCMC1XcHNLVm4xb3Y2Si1WTDJwMlZQRnRHZGJSRFUxQkY3ZUsyM3hUQmJiZ2RHN2ZiMVhMUFdTMl9KNmVBa2s2YWtWdWNnTldnemxKZHlmNUhDcHBEdE5lRWhJY0FVUzhNQg?oc=5",
-      "published_at": "2026-12-14T13:55:45+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "mixed",
-      "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
