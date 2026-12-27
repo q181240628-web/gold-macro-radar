@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-27T07:14:47.400573+00:00",
+  "generated_at": "2026-12-27T14:37:30.531088+00:00",
   "factors": [
     {
       "id": "DFII10",
@@ -160,8 +160,8 @@
       "id": "DFEDTARU",
       "name": "美联储目标利率上限",
       "category": "fed_policy",
-      "date": "2026-12-26",
-      "comparison_date": "2026-12-25",
+      "date": "2026-12-27",
+      "comparison_date": "2026-12-26",
       "value": 4.25,
       "previous": 4.25,
       "unit": "%",
@@ -176,7 +176,7 @@
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
       "source": "FRED（源自美联储/BLS/BEA等）",
       "qualification": "仅比较已公布历史值，不是实际值与分析师一致预期之差。",
-      "freshness_days": 1
+      "freshness_days": 0
     },
     {
       "id": "ICSA",
@@ -291,6 +291,58 @@
   ],
   "news": [
     {
+      "id": "rss:80ae57bd6de6a5eca2",
+      "title": "Gold, Silver Volatility Expected Amid Fed Minutes, Holidays - Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5",
+      "published_at": "2026-12-27T12:20:43+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:d401bb4e58a09f1b44",
+      "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGMxR0FXeXR3YW9fWWluMjNGcUJJcjVVQ1NmYlpzb3lTWTljeGZveERvNXFuQThzVjZuQmgtU0JtVWtuSDRTWDhEUFQ3ZjBnSkpqTGFnVzE4VkhKZnV6WERFTjJucEota1lmZXh6YzVOQ1pLd044ZWJNZWRVckpTREhRQ29WZTVYbEtVcDZwak9kWEpvUVJEWEU2WmlfdGpHdFBlUUxSTU8wUWRsekFlQ2NtYjNCZkNwdExONERrVXU4LW1SbXFJWDNha0JPU0NTbGJyd0V1WU9yeUdyd0gxWk9ta2s3ejI2bkp1X3B5QkZOMG1Qa3oxTkhEUDBsNHgxQUZDekdtYWZhQdIBjwJBVV95cUxPSGtTRXZqWF9GWjcwZENrNWNqVENJb0lsVElsQXdUT1JyVlBtSlhTMEgxWXhKbHlFR1o4aTV4NmwwZENWaXlWVVNNdk1CUFZtdWMxM2RtYjVTOGFsbUVmNnBDdVJES1JhQ2d3Uk9VS05sMTNyOXJIN3IyVHo5cG1iWHhOYUt1LTBxRUlMQUdDZHh1dFRzZ1kyYWZRdDNEZ0dScjI0R183cWFNY0ZsaTNXZlhYTWwwbko3REV6N01jaVRxWXVramo5M1R6a29YVmRRV3lSbjRVZ0gzSTRWNkJzb2tmYXU4cnZvSDVMbUwwd3pLRWlpdkFYTmh6dDQ3WDhqM0JwZklkaE9uaWp0ZFkw?oc=5",
+      "published_at": "2026-12-27T11:48:23+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:94ab70dfd2e107fd6a",
+      "title": "Gold Futures Gain 0.91% as Dollar Weakens, but Rate Bets Limit Recovery - JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWdTWDZoTldTZjFaUDctS0ktT3lYNGhyQ25kamFBb0hKWXBrcHRsblhsNkdwaDJlX29IRE9IYmljZGRTNGNIVVNTX1dZU1gwWmNfOF9Dd0pmOTVVZFdxbWlTR3B2VzN0VzVvQjNibFhhQ2NBXzRwWFI5ZEJKbzc0M29hb3dlbzhNZUs1T29VLUlBTUxxNzlVcEw5SlZCTDdlbHNIOEVmVVU0bk9W?oc=5",
+      "published_at": "2026-12-27T11:21:00+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:dd9defe0f9cf67a0ce",
+      "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027? - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
+      "published_at": "2026-12-27T08:41:42+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:9e995ec1f1faad941c",
       "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In? - NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1EwT3JuMlNobFhLYVBtdktYcXltN3Fma2syMHd3UE43Sk9BUGdTaHRrUUZBNnpuQ2RpRHBodXB5ZFd1aUk1M3o5RGlMaHJ1ajA4N0JUNVBndzVEVWFPc0tPdmwxYW5CYzc4RlU2REhUS1hSN3BoUVdGNlAxXzdvbnZzTXNtV0ZIU1FyYWI2Z0w2WGt0X0lPQnYyUVE3UnFlOEhBT0FCUnROUk9uR2tKc2czaDJXV2Y4alJsVlQ2UE5ncll0UlJPNlZYZTPSAdQBQVVfeXFMTXQ1Y2IxQkd6MFU4emJrQzM5TUNmTkxFYlhXNWRBTzJDS19TU0VNOEZQSDlra3A2c1l5WUVMWWxka2l0bnhVVUlWdk9NSWlac1o3Y0dpa3NtWXh0eTdnMkVrdDctZDRaTllQd1pWV0R5UXBvelZla1pabGZlTzBTUzlQMWk3aWZMZGZiQzZmb2FxWkZiMG5CQmFyNUdha0Y0cUlpOFZFVG9MdnNJdGkxRU1fc2tjWlk1Q2RuZXdaTUV6TGhyT1VKYVZldklvc2ZTRURmWnA?oc=5",
@@ -334,19 +386,6 @@
       "title": "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2RrVnMyRHZXcU9Ud3Vhd2hucmZIa1U3SUJQYnB1Z3o2ZFhLWEp4UVctdXdZUFg1VHg2bXljbGI1WFpfYUJ3RERhZ2htMlBGS2lFcTRjNDF4LWxDblFudHJYVUdoM2Q2eV9ISW5iaVBJdElVWTVJTkNaX1BrQ2t0YXQwckhQcVB0WVBRUFFpNTQxcnhHZ3FaTlpR?oc=5",
       "published_at": "2026-12-27T02:33:51+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:06e49c2026d86afa5b",
-      "title": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlJMS21pQjdaMmI0YnpzZVlCMUIwR2VEQXg5YWpYcDV0ZDhQSUlWTVlORzlOMFlmTWZiTi1pbnQ3cTJ1a1BnbG1iNkU5QktfN0owWWF3aXdtUXBaeVVfeV9lYlFOYk0xUDhOQmdFdVA1a05PUkR0elFXdUJQd0FBSkYxVFBFeHFaRTIzVjNzRjZEa2x3ZzBvTUVrUGZNcURFY2hhUlhDZTRkYkVJV243NXNETjBWYUkwRnU5cmhUTUlUS2s?oc=5",
-      "published_at": "2026-12-26T19:02:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -434,6 +473,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:e73e25e60c04d26a4a",
+      "title": "Banks see gold recovering in 2027 after a 35% fall from its January record - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWdCbnllamNnekVfVDd0dEJtX1h5TmJCazVVandIcWJBVjlSaVRBOWx0NGJFaGxEX3lBS19aR3lsb0FWZ2txaWNvd3Qwd0U5MF9IYlFHVFhCX3FNRnlGM204Q1hnM3hFcUs1R0R6Snd4SmdwcGRDYlhtakpfYkU0TUItNWlWM04tV0tlODVpU0ZLX3NzcDdJV2stdDNnS2ZLX2xJ?oc=5",
+      "published_at": "2026-12-25T14:56:24+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:5dd0e35494cb8711cf",
       "title": "Gold Analysis: Is XAU/USD Losing Momentum? - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc29VSjRMRGFMYkYxTmtvOG9iem5EU0lyOXBqT3NCUlhwYnlycmdqVVFVWUFubWl1UjdPOEhwRkd4WTZ6eGRsRDVaZldJdmVCS3FxVVJVS1VVY3VaMC1ZaDNNai13dS1HOUlqWXF6QU42SDhCNjZOWllpUmhtM0dURExlOXJ5VGF0aUlxemZIZzQ?oc=5",
@@ -451,6 +503,19 @@
       "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0V1U2NIWlZoVk1MUjJMY1VkaWd4SnY4VFU0bmN5WHMyM2JoYUhWdEgxajN0eDMwOHh2N1VGNU5JUms2VmRJTmlLdURmVEI2czU5WVlDWm90cXZzSnFBbEJVSFY5aC0zdFYwZTA0UTR4SXVQSjRPZ1M2MlBvV0p6Ny1jS2NPMXJoT1RsM296Y3dwX3pUd3VieGNsRHc?oc=5",
       "published_at": "2026-12-25T12:09:12+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:a43e346c5c6a9c92b8",
+      "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
@@ -546,71 +611,6 @@
       "group": "news",
       "signal": "mixed",
       "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:67c32f851d3f345542",
-      "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
-      "published_at": "2026-12-24T13:54:45+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:4c21359c5e19d47314",
-      "title": "Gold rises as dollar eases; Fed rate hike concerns linger - bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVliOFNPX2txWTQ1N1ZnOERKSWNGRnBpN3NtY3JLbmNvbm92TnE4UGN1LVZDT3RfYlk1aVl6OFlDNDh6WWw2cWpFQUpaQi1VSGZRekVkdDdzOGMxVHFZN2VtdWFtWU83ZkxPcG9zSjFLRHJWWlE0S1k3YkU4MnJlSnM2SmlvWUZ4b3dvbVNpVUpZMzhZeTlKZTBiR2psSTJ6ZXEyTF92VGRjZ0dtZy00eWFvNUd0bjg20gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
-      "published_at": "2026-12-24T13:30:21+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:f240253ade971d7709",
-      "title": "What happened to the gold price in 2026? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajBnUHFjRDktY05kYWFLYUpNNG1YVHZtZjdoeWM0RnVtekNPbTNZOVduaEdBRGxHZmJrSWRMY1hpQ096ckU0ZVFLTVpBV0xZOW9zNGNURDE3elAzcTdhcWVwR1ZyZWNvN2o3b1c1VXZ4b3VEYVRVN2tWQ1BmTDZhS0FPQ2FnNFBVYXhvQnN5QVhKTUxGb0E?oc=5",
-      "published_at": "2026-12-24T11:21:41+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:eb7efa4a1a4fddbcd3",
-      "title": "Gold Rises As Dollar Pauses Rally - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DT1YyM2xqZHItbGZ4NVIxWFdoREVKd1p2N2dwbk1MZTIzY1NBQUhOUlpEaWltcXRGUTBJeTZNMGVZclVILUl1d3BDYUQ4ZEVybXBsdmNPVW5DSTltTnplSlJyTXRqR1B2Y2EzSWg2bw?oc=5",
-      "published_at": "2026-12-24T10:08:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:1f1db5a52e6a95d046",
-      "title": "Gold Rises to $3,655.61 as the U.S. Dollar Retreats - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmp0eXNOR18xYW9wcEI0V2hLMUt3ZjFTYlNucFpjN0NNcVU4OE5RVnlaU3ltbk43UEg4NE44VEpfaXkyUU5RaVV1dmhsc0xUR1E5Y0RPdFEzRHE2VXpMcXpGeTlRbDhVTzdNeUpRTC1nMlNOUGp0YWRsSm53NVMzNA?oc=5",
-      "published_at": "2026-12-24T08:02:41+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
       "confidence": "低",
       "kind": "news",
       "classification_basis": "标题规则初判，不代表已验证报道正文"
