@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-01T17:24:09.016019+00:00",
+  "generated_at": "2027-01-01T23:37:12.562187+00:00",
   "events": [
+    {
+      "id": "rss:4d512110be769189d9",
+      "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade - cfo.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0NCcjRoeERfMVRHa29oZHVtVEZWUzBHNzZYZWVaRVlLVXgtSWc0d0w4VUFBY0hMYkxTOGllY2t4bFJIbUE2bUVOak90YmhZTE9XZ0RJeHZ6QXRHa0daQjMzdjJjNUl6cVdmNVJXUzExNFVqRzBHTlF2VTBROThLdV9KWTU4Q3J0U0NrMk9KOThYRElDQ2toRlF3TFdhS0VHUnQ4dG5yNWlkT2d3VVdEVURybkl0UjFzeXfSAb8BQVVfeXFMTnZuMENIU3R4YlpfYUdqcE9kbFRPZi1hVlNCcGYzRjBmUzFsM2pkM2JhdTNCV3JnRHJncGZzenlZeDBGeUxfUVdYMTVIalA4QTFpQXYtVHdLTjROdHlXY1p3aTFSbUF1RS1LTXlIMmdEOXVJVUEzQzUwOHd0Mk1tRVlEb1M5TjZ5ekFxdC1xSnktVzFSVmIxYnlmWEVfcExXN2VpWkNSOFB3Qnhaa2pVRTJJeTB4RVQzRU05WVBNcEk?oc=5",
+      "published_at": "2027-01-01T21:16:27+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
+      "id": "rss:5818c34b102a4e895d",
+      "title": "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZE1BelFkS0twbDJvbWo0RzY5N21RSW9OYUthVGd3NXNxQlN2c1RDY3RhQ0NwQkE4SXhoODBYWVNVUkc2bm81UGVxd0k1eW01bjRXcjNsRWd2VXV5NDBvWlV3OVBvemUwM3pCLXNiTlRiOTRIYWhCdGdpdDdOOWloMFpxUWZ4VEZ6Z2ZrUzhaSEJwSko3MXdaTjA1UnlrVXZDSXdTWnVpZHZKYy1NZVF6SDJtZkpfLV9OWDRwWVNCcVBnX2xFR2pYTXdQdEdrdmd4Y2VRRmlQN2xJdklGWWlPRGpzZEpJUFVTSkp3NFJqMjJpVGs?oc=5",
+      "published_at": "2027-01-01T21:12:49+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "unknown",
+      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
     {
       "id": "rss:d3b79194130fd39a04",
       "title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union",
@@ -483,6 +509,19 @@
       "classification_basis": "标题规则初判，不代表已验证报道正文"
     },
     {
+      "id": "rss:4f7f15ca292934760e",
+      "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+      "published_at": "2026-12-30T22:30:20+00:00",
+      "source": "黄金与宏观新闻线索",
+      "group": "news",
+      "signal": "mixed",
+      "reason": "油价或供给新闻的黄金传导取决于通胀预期与实际利率。",
+      "confidence": "低",
+      "kind": "news",
+      "classification_basis": "标题规则初判，不代表已验证报道正文"
+    },
+    {
       "id": "rss:40edd0e7df91dafd69",
       "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report - Kitco",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
@@ -588,7 +627,7 @@
     },
     {
       "id": "rss:53c91ec259a0018e9b",
-      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
       "published_at": "2026-12-30T19:50:01+00:00",
       "source": "黄金与宏观新闻线索",
@@ -4559,45 +4598,6 @@
       "title": "Gold prices stall amid expectations of further Fed rate hikes - سانا",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TUlFHMHpCZGNUTGgzMmEzWUoyRGZiS0ZMdWRsRlhCdFdOMkwyRjhqN3ZXaERCc2dpWDBuWkdmcHVyTl8zaG9sWE1lRy0?oc=5",
       "published_at": "2026-12-21T08:08:04+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "当前仅抓取标题，未核对全文或市场一致预期。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:daddc7a94318971d14",
-      "title": "Gold stabilizes near $3,650 as Fed hike bets cap upside before US PCE - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
-      "published_at": "2026-12-21T07:59:11+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:eb5d6c0edebc021eda",
-      "title": "XAUUSD: Gold Hovers Below $3,700 as Christmas-Week Inflation Test Looms - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUmw3eS1ycnlSV2c1V1N0NGNSQXZSYzRaT2pYWWVZVFZONzk1dnJNbzJwclVPT1RUNGswZ2FjcW1kZVlUaGlkN1VFbnh0U0luZnQ0R2V5Z0tPTThRdXBBRFljT2w3UE93bXFzdkdoYjhaZ2VaaVVEZGdsSXRJQkgwZ3I1ckVzMldJbDlLMVhXSGhWM2tGM2VRdUZNLWhKdVZldVNTZVg4NHNvLV9JeTZ6cHhzVlpQak1fbUM5emRPb2ZsZmQ2NnZnQndfUQ?oc=5",
-      "published_at": "2026-12-21T06:54:00+00:00",
-      "source": "黄金与宏观新闻线索",
-      "group": "news",
-      "signal": "unknown",
-      "reason": "数据或政策标题不足以判断相对市场预期的意外程度。需看实际值、预期、修正。",
-      "confidence": "低",
-      "kind": "news",
-      "classification_basis": "标题规则初判，不代表已验证报道正文"
-    },
-    {
-      "id": "rss:cb9581d44f13321010",
-      "title": "Gold rises as weaker dollar supports prices - Somoy News",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Yd1RkcENIak9DRHNleFUyNWxRWEZYcDU4Mm9rZmJCdmZrNE4yT1JUR3NjZmhaQVlGSHhhUk1oeUF4Z093TzBPX0Z3RzgzejlNcUJlUVZhdXBXUmVwN2g5UC1iQ1JSTGpFTFQw?oc=5",
-      "published_at": "2026-12-21T06:44:46+00:00",
       "source": "黄金与宏观新闻线索",
       "group": "news",
       "signal": "unknown",
